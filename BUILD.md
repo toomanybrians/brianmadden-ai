@@ -1151,3 +1151,5 @@ Brian's calls on the open list from earlier today: build the missed-brief alert,
 - **Audit:** the pipeline-health check false-flagged a weekday at the edge of its 14-day window (timestamp vs. midnight cutoff). Fixed.
 
 Open: install and test the alert; Brian's review of `me/predictions.md`; the overdue Weekly Wrap Up (started as its own session). Untouched and undecided: articles still cap at 3 to 6 bullets, flagged YouTube links get page text only, no private transcript store.
+
+Update, same day: the alert's box timer (`brianmadden-ai-alert.timer`, weekdays 08:15 Paris, copied from the daily timer's units) is installed and its script proven end to end: the box's script dispatched `missed-brief-alert.yml` on the first attempt and the run found today's brief on `main` and sent nothing. A `test=true` dispatch had already sent a labelled test email, so the secrets and template work. Unexercised: a real missed brief, the first scheduled firing (Monday 2026-11-09), and the paste fix in Substack.

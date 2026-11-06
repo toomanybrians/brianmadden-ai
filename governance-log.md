@@ -21,6 +21,8 @@ Audit trail for all content synced to brianmadden.ai. Every commit gets an entry
 
 **Result: COMMITTED** (predictions file committed locally, not pushed).
 
+**Update, same day:** the box timer (`brianmadden-ai-alert.timer`, weekdays 08:15 Paris, units copied from the daily timer's pair) was installed by Brian and the box's script was proven end to end. A test dispatch had already sent a labelled `[TEST]` email through the hosted runner, so the Gmail secrets and the template are confirmed. The box's script then dispatched the workflow on its first attempt, and the run found today's brief on `main` and reported nothing, which is the correct quiet result. Still unexercised: the alert firing on a real missing brief, the timer's first scheduled run (Monday 2026-11-09), and the paste fix in Substack's editor.
+
 ## 2026-11-06 — Ingest: three fixes found in three weeks of pipeline logs
 
 **What changed:**
