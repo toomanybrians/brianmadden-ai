@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "generated": "2026-10-20",
+  "generated": "2026-11-06",
   "description": "Machine-readable index of all files in the brianmadden.ai expert knowledge module. Designed for MCP server consumption.",
-  "total_files": 128,
-  "total_words": 297157,
+  "total_files": 129,
+  "total_words": 300663,
   "files": [
     {
       "path": "AGENTS.md",
@@ -11,7 +11,7 @@
       "authority_level": null,
       "file_type": null,
       "tags": [],
-      "word_count": 1806,
+      "word_count": 1897,
       "staleness_threshold": null
     },
     {
@@ -20,7 +20,7 @@
       "authority_level": null,
       "file_type": null,
       "tags": [],
-      "word_count": 1806,
+      "word_count": 1897,
       "staleness_threshold": null
     },
     {
@@ -38,7 +38,7 @@
       "authority_level": null,
       "file_type": null,
       "tags": [],
-      "word_count": 3833,
+      "word_count": 3870,
       "staleness_threshold": null
     },
     {
@@ -474,6 +474,23 @@
       "updated": "2026-10-12",
       "description": "A curated list of future post ideas Brian is considering writing. Ideas only—nothing here is a position, a commitment, or a schedule. The lowest-authority file in the repo.",
       "last_reviewed": "2026-09-25"
+    },
+    {
+      "path": "me/predictions.md",
+      "title": "Predictions: where I think this goes",
+      "authority_level": 5,
+      "file_type": "forecast",
+      "tags": [
+        "predictions",
+        "forecast",
+        "2027",
+        "current-thinking"
+      ],
+      "word_count": 3287,
+      "staleness_threshold": "weeks",
+      "date": "2026-11-06",
+      "updated": "2026-11-06",
+      "description": "Brian's running forecasts for 2027, each with rough odds and where it comes from, plus a scorecard of the 2026 predictions. A living file: updated as evidence moves, never rewritten silently. Forecasts, not positions."
     },
     {
       "path": "me/profile.md",
