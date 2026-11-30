@@ -776,3 +776,16 @@ Notes from each recurrence:
 - Nate B. Jones adds the mechanism (agent workloads consume DDR5/LPDDR server memory, competing with consumer devices), DDR5 contract price $8.70 to $48 in 11 months, memory at 54% of budget-phone parts cost, Gartner +17% PC prices, Micron expecting tighter supply through 2028.
 
 **Status: not yet reviewed by Brian.**
+
+## `llm-api-traffic-as-intrusion-indicator` — flagged 2026-11-30
+
+FBI listing LLM API endpoints as indicators of compromise, making unexpected outbound AI API calls a SOC hunting target and raising the value of knowing which AI traffic is sanctioned.
+
+First seen 2026-11-18, recurred 3 times through 2026-11-30.
+
+Notes from each recurrence:
+
+- NY Post mainstream pickup of the same FBI ARTEX FLASH advisory covered yesterday; no new indicator detail.
+- Separate but similar: Google threat intel says AI attack tools leave noisy behavioral fingerprints (retries, request bursts, hallucinated targets) that defenders can detect, alongside a 1.3-second agentic admin takeover via ARTEX.
+
+**Status: not yet reviewed by Brian.**

@@ -1638,11 +1638,12 @@
     "slug": "llm-api-traffic-as-intrusion-indicator",
     "description": "FBI listing LLM API endpoints as indicators of compromise, making unexpected outbound AI API calls a SOC hunting target and raising the value of knowing which AI traffic is sanctioned.",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-19",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-11-30",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "NY Post mainstream pickup of the same FBI ARTEX FLASH advisory covered yesterday; no new indicator detail."
+      "NY Post mainstream pickup of the same FBI ARTEX FLASH advisory covered yesterday; no new indicator detail.",
+      "Separate but similar: Google threat intel says AI attack tools leave noisy behavioral fingerprints (retries, request bursts, hallucinated targets) that defenders can detect, alongside a 1.3-second agentic admin takeover via ARTEX."
     ]
   },
   {
@@ -1733,7 +1734,27 @@
     "slug": "ai-client-hosts-apps-invisible-to-os-controls",
     "description": "AI clients hosting user-generated apps inside their own process (Claude artifacts installed as desktop apps), so OS permission controls and app-store review see only the AI client, not the individual apps running in it.",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-30",
+    "count": 2,
+    "status": "watching",
+    "history": [
+      "Same Claude install-as-app launch as yesterday; new detail that it's disabled for Enterprise, HIPAA, and zero-data-retention accounts, so exposure is personal-plan users."
+    ]
+  },
+  {
+    "slug": "knowledge-output-outpaces-institutional-absorption",
+    "description": "AI generating verified results faster than institutions can absorb or review them (Left to Solve's thousands of daily Lean proofs, an unread 17M-line Riemann proof), an institutional-scale version of the human absorption limit.",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "cross-model-output-homogenization",
+    "description": "Writing and creative output converging on one recognizable AI style across people and across models ('Claudyceps', near-identical RPG themes from different models), a risk for organizations rendering everything from shared canon through the same models.",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
     "count": 1,
     "status": "watching",
     "history": []
