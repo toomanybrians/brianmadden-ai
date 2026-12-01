@@ -789,3 +789,68 @@ Notes from each recurrence:
 - Separate but similar: Google threat intel says AI attack tools leave noisy behavioral fingerprints (retries, request bursts, hallucinated targets) that defenders can detect, alongside a 1.3-second agentic admin takeover via ARTEX.
 
 **Status: not yet reviewed by Brian.**
+
+## `ai-expands-senior-management-span-of-control` — flagged 2026-12-01
+
+AI used by executives to monitor the whole firm directly, as an easier alternative to org redesign—visibility feeding centralization rather than the knowledge factory.
+
+First seen 2026-10-26, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Anthropic's Claude Enterprise 'smart reports' give employers per-employee and per-team AI-usage efficiency analytics, AI-sourced visibility into individual workers rather than into AI activity.
+- Separate occurrence of a similar pattern: Mollick's 'organizational operating system' would remove the 5-6 direct report limit, framed as coordination rather than executive monitoring.
+
+**Status: not yet reviewed by Brian.**
+
+## `security-vendors-consolidating-agent-traffic-governance` — flagged 2026-12-01
+
+Network/endpoint security incumbents buying their way into agent governance (CrowdStrike-Zscaler $43.9B pitched at agent-to-data traffic, Palo Alto-Applied Compute $4.5B), with proxy-centric architectures claiming a layer Brian argues can't see content.
+
+First seen 2026-11-24, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Cybersecurity Dive repeats the CrowdStrike-Zscaler $43.9B deal amid AI-enabled campaigns; no new detail on architecture.
+- Same CrowdStrike-Zscaler deal reported again; new separate data point is Workday buying agentic identity platform C1.ai for $850M.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-paced-patching-causes-self-inflicted-outages` — flagged 2026-12-01
+
+AI-compressed discovery-to-exploit timelines forcing rushed patches that break production systems (reported FAA, Outlook, iCloud, Chase outages) while incident-response capacity runs out.
+
+First seen 2026-11-25, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- ResilientCyber thread argues AI vuln discovery (Mythos) raises a 'security poverty line' only well-funded orgs can clear, fixes applied faster than they can be reviewed, open-source repos going private; Cybersecurity Dive repeats the OpenAI/Cisco temporary-block framework and 22 Check Point compromises.
+- SemiAnalysis attributes a ~4-day NSA outage and an FAA ground stop to rushed patches; Miessler adds incident response firms turning customers away.
+
+**Status: not yet reviewed by Brian.**
+
+## `neocloud-infrastructure-security-baseline-gap` — flagged 2026-12-01
+
+SemiAnalysis's ClusterMAX audit found widespread, basic security failures (open management networks, shared root SSH, no tenant isolation) across neocloud GPU providers, independent of any agent-behavior story — a compute-layer governance gap distinct from agent identity or workspace control.
+
+First seen 2026-08-31, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Not the same audit: CoreWeave bonds at 15-16% and neoclouds down 30-40% show financial rather than security fragility at the same layer; weak touch.
+- Dragos audit found inference providers on OpenRouter not honoring zero-data-retention claims; 125 endpoints stripped of the label, some providers delisted.
+
+**Status: not yet reviewed by Brian.**
+
+## `zero-data-retention-blinds-incident-attribution` — flagged 2026-12-01
+
+Enterprise zero-data-retention terms delete every AI interaction log, so a serious AI-caused incident could be impossible to attribute (Karnofsky), setting privacy against incident forensics.
+
+First seen 2026-11-17, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Bedrock Trusted Access (Anthropic EFS/EDC) replaces ZDR exceptions (guaranteed only through June 30, 2027) with retention in customer-owned S3 under customer keys, reviewed by the customer's own team, which partly restores incident forensics.
+- Inverse angle: ZDR claims themselves turn out to be unverified and sometimes false, per the OpenRouter/Dragos audit.
+
+**Status: not yet reviewed by Brian.**

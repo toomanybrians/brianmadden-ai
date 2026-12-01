@@ -465,10 +465,12 @@
     "slug": "ai-tool-retry-loops-amplify-infra-outages",
     "description": "A GitHub outage traced to Copilot's retry loop spiking request traffic roughly 12x during a capacity shortfall \u2014 AI-tool retry behavior turning ordinary infrastructure hiccups into major outages, a new operational-risk category distinct from security or governance failure.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-08-27",
-    "count": 1,
+    "last_seen": "2026-12-01",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Related but distinct: Tunguz reports agents generating 29x the database queries and 50x the rollbacks of humans as steady-state load, not a failure mode."
+    ]
   },
   {
     "slug": "vertical-ai-lock-in-vs-neutral-workspace",
@@ -531,11 +533,12 @@
     "slug": "neocloud-infrastructure-security-baseline-gap",
     "description": "SemiAnalysis's ClusterMAX audit found widespread, basic security failures (open management networks, shared root SSH, no tenant isolation) across neocloud GPU providers, independent of any agent-behavior story \u2014 a compute-layer governance gap distinct from agent identity or workspace control.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-11-02",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-01",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Not the same audit: CoreWeave bonds at 15-16% and neoclouds down 30-40% show financial rather than security fragility at the same layer; weak touch."
+      "Not the same audit: CoreWeave bonds at 15-16% and neoclouds down 30-40% show financial rather than security fragility at the same layer; weak touch.",
+      "Dragos audit found inference providers on OpenRouter not honoring zero-data-retention claims; 125 endpoints stripped of the label, some providers delisted."
     ]
   },
   {
@@ -1310,11 +1313,12 @@
     "slug": "ai-expands-senior-management-span-of-control",
     "description": "AI used by executives to monitor the whole firm directly, as an easier alternative to org redesign\u2014visibility feeding centralization rather than the knowledge factory.",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-11-02",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-01",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Anthropic's Claude Enterprise 'smart reports' give employers per-employee and per-team AI-usage efficiency analytics, AI-sourced visibility into individual workers rather than into AI activity."
+      "Anthropic's Claude Enterprise 'smart reports' give employers per-employee and per-team AI-usage efficiency analytics, AI-sourced visibility into individual workers rather than into AI activity.",
+      "Separate occurrence of a similar pattern: Mollick's 'organizational operating system' would remove the 5-6 direct report limit, framed as coordination rather than executive monitoring."
     ]
   },
   {
@@ -1606,11 +1610,12 @@
     "slug": "zero-data-retention-blinds-incident-attribution",
     "description": "Enterprise zero-data-retention terms delete every AI interaction log, so a serious AI-caused incident could be impossible to attribute (Karnofsky), setting privacy against incident forensics.",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-24",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-01",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Bedrock Trusted Access (Anthropic EFS/EDC) replaces ZDR exceptions (guaranteed only through June 30, 2027) with retention in customer-owned S3 under customer keys, reviewed by the customer's own team, which partly restores incident forensics."
+      "Bedrock Trusted Access (Anthropic EFS/EDC) replaces ZDR exceptions (guaranteed only through June 30, 2027) with retention in customer-owned S3 under customer keys, reviewed by the customer's own team, which partly restores incident forensics.",
+      "Inverse angle: ZDR claims themselves turn out to be unverified and sometimes false, per the OpenRouter/Dragos audit."
     ]
   },
   {
@@ -1692,11 +1697,12 @@
     "slug": "security-vendors-consolidating-agent-traffic-governance",
     "description": "Network/endpoint security incumbents buying their way into agent governance (CrowdStrike-Zscaler $43.9B pitched at agent-to-data traffic, Palo Alto-Applied Compute $4.5B), with proxy-centric architectures claiming a layer Brian argues can't see content.",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-25",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-01",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Cybersecurity Dive repeats the CrowdStrike-Zscaler $43.9B deal amid AI-enabled campaigns; no new detail on architecture."
+      "Cybersecurity Dive repeats the CrowdStrike-Zscaler $43.9B deal amid AI-enabled campaigns; no new detail on architecture.",
+      "Same CrowdStrike-Zscaler deal reported again; new separate data point is Workday buying agentic identity platform C1.ai for $850M."
     ]
   },
   {
@@ -1712,11 +1718,12 @@
     "slug": "ai-paced-patching-causes-self-inflicted-outages",
     "description": "AI-compressed discovery-to-exploit timelines forcing rushed patches that break production systems (reported FAA, Outlook, iCloud, Chase outages) while incident-response capacity runs out.",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-26",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-01",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "ResilientCyber thread argues AI vuln discovery (Mythos) raises a 'security poverty line' only well-funded orgs can clear, fixes applied faster than they can be reviewed, open-source repos going private; Cybersecurity Dive repeats the OpenAI/Cisco temporary-block framework and 22 Check Point compromises."
+      "ResilientCyber thread argues AI vuln discovery (Mythos) raises a 'security poverty line' only well-funded orgs can clear, fixes applied faster than they can be reviewed, open-source repos going private; Cybersecurity Dive repeats the OpenAI/Cisco temporary-block framework and 22 Check Point compromises.",
+      "SemiAnalysis attributes a ~4-day NSA outage and an FAA ground stop to rushed patches; Miessler adds incident response firms turning customers away."
     ]
   },
   {
@@ -1745,16 +1752,29 @@
     "slug": "knowledge-output-outpaces-institutional-absorption",
     "description": "AI generating verified results faster than institutions can absorb or review them (Left to Solve's thousands of daily Lean proofs, an unread 17M-line Riemann proof), an institutional-scale version of the human absorption limit.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
-    "count": 1,
+    "last_seen": "2026-12-01",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Separate occurrence: Doctorow on open-source maintainers drowned by plausible AI-generated patches while the user-to-maintainer pipeline thins."
+    ]
   },
   {
     "slug": "cross-model-output-homogenization",
     "description": "Writing and creative output converging on one recognizable AI style across people and across models ('Claudyceps', near-identical RPG themes from different models), a risk for organizations rendering everything from shared canon through the same models.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
+    "count": 2,
+    "status": "watching",
+    "history": [
+      "Linas Beli\u016bnas argues investors using the same AI tools converge on the same deals, a decision-level version of the pattern."
+    ]
+  },
+  {
+    "slug": "agent-shaped-infrastructure-load",
+    "description": "Agents producing structurally different steady-state infrastructure load than humans (29x DB queries on MotherDuck, 20x branches and 50x rollbacks on Neon, bots at 57.4% of web requests), breaking capacity plans and rate limits built for human usage.",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
     "count": 1,
     "status": "watching",
     "history": []
