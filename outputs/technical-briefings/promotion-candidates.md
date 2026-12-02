@@ -854,3 +854,29 @@ Notes from each recurrence:
 - Inverse angle: ZDR claims themselves turn out to be unverified and sometimes false, per the OpenRouter/Dragos audit.
 
 **Status: not yet reviewed by Brian.**
+
+## `knowledge-output-outpaces-institutional-absorption` — flagged 2026-12-02
+
+AI generating verified results faster than institutions can absorb or review them (Left to Solve's thousands of daily Lean proofs, an unread 17M-line Riemann proof), an institutional-scale version of the human absorption limit.
+
+First seen 2026-11-30, recurred 3 times through 2026-12-02.
+
+Notes from each recurrence:
+
+- Separate occurrence: Doctorow on open-source maintainers drowned by plausible AI-generated patches while the user-to-maintainer pipeline thins.
+- Enterprise version: Anthropic's customer study names 'too much AI output to verify' as the top adoption bottleneck, and a Sonar survey finds 76% of devs say AI code generation outpaces verification capacity.
+
+**Status: not yet reviewed by Brian.**
+
+## `federal-labor-data-cannot-measure-ai-job-effects` — flagged 2026-12-02
+
+Federal labor statistics (lagging SOC codes, unjoinable CPS/JOLTS/OEWS, falling response rates) can't measure AI's effect on specific occupations, leaving vendor and company data as the main evidence on AI and jobs.
+
+First seen 2026-10-29, recurred 3 times through 2026-12-02.
+
+Notes from each recurrence:
+
+- Partial counterpoint: the October BLS report did surface occupation-level signal (document-preparation services -17% YoY, call centers -4.7%), though it can't attribute it to AI.
+- Today's job-impact evidence is all vendor or company data: Anthropic's own customer interviews (two-thirds hiring less), Ramp spend data, and an SHL survey on AI replacement and rehiring.
+
+**Status: not yet reviewed by Brian.**

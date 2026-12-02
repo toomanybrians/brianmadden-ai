@@ -1373,11 +1373,12 @@
     "slug": "federal-labor-data-cannot-measure-ai-job-effects",
     "description": "Federal labor statistics (lagging SOC codes, unjoinable CPS/JOLTS/OEWS, falling response rates) can't measure AI's effect on specific occupations, leaving vendor and company data as the main evidence on AI and jobs.",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-11-10",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-02",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Partial counterpoint: the October BLS report did surface occupation-level signal (document-preparation services -17% YoY, call centers -4.7%), though it can't attribute it to AI."
+      "Partial counterpoint: the October BLS report did surface occupation-level signal (document-preparation services -17% YoY, call centers -4.7%), though it can't attribute it to AI.",
+      "Today's job-impact evidence is all vendor or company data: Anthropic's own customer interviews (two-thirds hiring less), Ramp spend data, and an SHL survey on AI replacement and rehiring."
     ]
   },
   {
@@ -1752,11 +1753,12 @@
     "slug": "knowledge-output-outpaces-institutional-absorption",
     "description": "AI generating verified results faster than institutions can absorb or review them (Left to Solve's thousands of daily Lean proofs, an unread 17M-line Riemann proof), an institutional-scale version of the human absorption limit.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-01",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-02",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Separate occurrence: Doctorow on open-source maintainers drowned by plausible AI-generated patches while the user-to-maintainer pipeline thins."
+      "Separate occurrence: Doctorow on open-source maintainers drowned by plausible AI-generated patches while the user-to-maintainer pipeline thins.",
+      "Enterprise version: Anthropic's customer study names 'too much AI output to verify' as the top adoption bottleneck, and a Sonar survey finds 76% of devs say AI code generation outpaces verification capacity."
     ]
   },
   {
@@ -1775,6 +1777,24 @@
     "description": "Agents producing structurally different steady-state infrastructure load than humans (29x DB queries on MotherDuck, 20x branches and 50x rollbacks on Neon, bots at 57.4% of web requests), breaking capacity plans and rate limits built for human usage.",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "deterministic-rules-decide-over-model-judgment",
+    "description": "Systems that limit models to answering scoped questions or proposing hypotheses while deterministic rules or tests make the final decision (AWS Greenlight, AWS Continuum's sandbox-verified patches, Miessler's Deeds with 112 rules over 44 model questions).",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "cheap-ai-scrutiny-exposes-legacy-records",
+    "description": "Near-free AI analysis making previously uneconomical audits routine, so existing records (financial books, old research, past decisions) become newly checkable after the fact (Mollick on petty embezzlement and pre-2026 papers).",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
     "count": 1,
     "status": "watching",
     "history": []
