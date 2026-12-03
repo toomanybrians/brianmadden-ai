@@ -880,3 +880,16 @@ Notes from each recurrence:
 - Today's job-impact evidence is all vendor or company data: Anthropic's own customer interviews (two-thirds hiring less), Ramp spend data, and an SHL survey on AI replacement and rehiring.
 
 **Status: not yet reviewed by Brian.**
+
+## `ai-client-hosts-apps-invisible-to-os-controls` — flagged 2026-12-03
+
+AI clients hosting user-generated apps inside their own process (Claude artifacts installed as desktop apps), so OS permission controls and app-store review see only the AI client, not the individual apps running in it.
+
+First seen 2026-11-27, recurred 3 times through 2026-12-03.
+
+Notes from each recurrence:
+
+- Same Claude install-as-app launch as yesterday; new detail that it's disabled for Enterprise, HIPAA, and zero-data-retention accounts, so exposure is personal-plan users.
+- Stokes describes Claude artifacts as full hosted apps with session state and local storage, plus a CRO building and discarding a one-off app mid-meeting.
+
+**Status: not yet reviewed by Brian.**

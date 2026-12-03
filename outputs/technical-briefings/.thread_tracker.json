@@ -1742,11 +1742,12 @@
     "slug": "ai-client-hosts-apps-invisible-to-os-controls",
     "description": "AI clients hosting user-generated apps inside their own process (Claude artifacts installed as desktop apps), so OS permission controls and app-store review see only the AI client, not the individual apps running in it.",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-30",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-03",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Same Claude install-as-app launch as yesterday; new detail that it's disabled for Enterprise, HIPAA, and zero-data-retention accounts, so exposure is personal-plan users."
+      "Same Claude install-as-app launch as yesterday; new detail that it's disabled for Enterprise, HIPAA, and zero-data-retention accounts, so exposure is personal-plan users.",
+      "Stokes describes Claude artifacts as full hosted apps with session state and local storage, plus a CRO building and discarding a one-off app mid-meeting."
     ]
   },
   {
@@ -1776,25 +1777,47 @@
     "slug": "agent-shaped-infrastructure-load",
     "description": "Agents producing structurally different steady-state infrastructure load than humans (29x DB queries on MotherDuck, 20x branches and 50x rollbacks on Neon, bots at 57.4% of web requests), breaking capacity plans and rate limits built for human usage.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01",
-    "count": 1,
+    "last_seen": "2026-12-03",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "AWS says agents query in parallel at machine speed, often hundreds of queries per question, and is redesigning Aurora (branching, cluster groups) around that load."
+    ]
   },
   {
     "slug": "deterministic-rules-decide-over-model-judgment",
     "description": "Systems that limit models to answering scoped questions or proposing hypotheses while deterministic rules or tests make the final decision (AWS Greenlight, AWS Continuum's sandbox-verified patches, Miessler's Deeds with 112 rules over 44 model questions).",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "count": 1,
+    "last_seen": "2026-12-03",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Salesforce frames its whole agent strategy as pairing probabilistic AI reasoning with deterministic systems of record, and meters execution separately from free schema discovery."
+    ]
   },
   {
     "slug": "cheap-ai-scrutiny-exposes-legacy-records",
     "description": "Near-free AI analysis making previously uneconomical audits routine, so existing records (financial books, old research, past decisions) become newly checkable after the fact (Mollick on petty embezzlement and pre-2026 papers).",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "labs-buying-enterprise-operational-records",
+    "description": "AI labs and data brokers paying businesses six to seven figures for multi-year operating records (micro1), turning a company's tacit operational knowledge into a sellable asset with no governance position on who decides to sell it.",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "ai-managed-entities-without-human-management",
+    "description": "Legal structures for companies run entirely by AI agents with human members shielded from liability (Delaware Secretary of State proposal), a new point in the agent-liability allocation question.",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
     "count": 1,
     "status": "watching",
     "history": []

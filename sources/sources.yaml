@@ -1486,3 +1486,21 @@ sources:
     sender: aifutures1@substack.com
     priority: regular
     note: "Auto-discovered from a real brain@ ingestion on 2026-12-01 — documentation only, not a gate (see the header comment above 'sources:'). Not yet reviewed by Brian."
+
+  - id: a16z-2
+    name: "a16z"
+    type: newsletter
+    url: null  # not looked up — auto-added, fill in if known
+    feed_url: null
+    sender: a16z@substack.com
+    priority: regular
+    note: "Auto-discovered from a real brain@ ingestion on 2026-12-03 — documentation only, not a gate (see the header comment above 'sources:'). Not yet reviewed by Brian."
+
+  - id: alphasignal-2
+    name: "AlphaSignal"
+    type: newsletter
+    url: null  # not looked up — auto-added, fill in if known
+    feed_url: null
+    sender: briefing@alphasignal.ai
+    priority: regular
+    note: "Auto-discovered from a real brain@ ingestion on 2026-12-03 — documentation only, not a gate (see the header comment above 'sources:'). Not yet reviewed by Brian."
