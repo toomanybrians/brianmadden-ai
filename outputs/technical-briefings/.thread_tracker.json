@@ -276,10 +276,12 @@
     "slug": "second-brain-as-discoverable-legal-record",
     "description": "AI chat transcripts and, by extension, versioned personal/organizational knowledge layers as subpoenable litigation evidence \u2014 the adversarial mirror of the brain-portability question, with no governance position in canon.",
     "first_seen": "2026-08-19",
-    "last_seen": "2026-08-19",
-    "count": 1,
+    "last_seen": "2026-12-04",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Recorded meetings and interactions become searchable evidence once LLMs can review them cheaply (Mollick, The Generalist)."
+    ]
   },
   {
     "slug": "deployer-opacity-about-actual-capability",
@@ -1799,10 +1801,12 @@
     "slug": "cheap-ai-scrutiny-exposes-legacy-records",
     "description": "Near-free AI analysis making previously uneconomical audits routine, so existing records (financial books, old research, past decisions) become newly checkable after the fact (Mollick on petty embezzlement and pre-2026 papers).",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "count": 1,
+    "last_seen": "2026-12-04",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Mollick: always-on recording devices plus LLM review make stored interactions newly reviewable, since human review time was the only thing keeping recordings harmless."
+    ]
   },
   {
     "slug": "labs-buying-enterprise-operational-records",
@@ -1818,6 +1822,15 @@
     "description": "Legal structures for companies run entirely by AI agents with human members shielded from liability (Delaware Secretary of State proposal), a new point in the agent-liability allocation question.",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "labor-supply-shrinkage-masks-ai-displacement",
+    "description": "Net-negative immigration and a shrinking working-age population pushing US unemployment down despite weak hiring, making the unemployment rate a poor gauge of AI's labor impact through 2028 (Levanon/Brookings).",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
     "count": 1,
     "status": "watching",
     "history": []
