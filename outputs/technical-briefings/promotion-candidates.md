@@ -893,3 +893,29 @@ Notes from each recurrence:
 - Stokes describes Claude artifacts as full hosted apps with session state and local storage, plus a CRO building and discarding a one-off app mid-meeting.
 
 **Status: not yet reviewed by Brian.**
+
+## `deterministic-rules-decide-over-model-judgment` — flagged 2026-12-07
+
+Systems that limit models to answering scoped questions or proposing hypotheses while deterministic rules or tests make the final decision (AWS Greenlight, AWS Continuum's sandbox-verified patches, Miessler's Deeds with 112 rules over 44 model questions).
+
+First seen 2026-12-02, recurred 3 times through 2026-12-07.
+
+Notes from each recurrence:
+
+- Salesforce frames its whole agent strategy as pairing probabilistic AI reasoning with deterministic systems of record, and meters execution separately from free schema discovery.
+- Harness patterns where scored rules (frequency x severity thresholds, missing-source blocks) decide merge and distribution instead of model judgment.
+
+**Status: not yet reviewed by Brian.**
+
+## `personal-agents-inflate-inbound-service-demand` — flagged 2026-12-07
+
+Consumer agents that retry persistently, call multiple vendors at once, and fall back to phone when APIs fail could raise enterprise contact-center and service load rather than lowering it (Salesforce claim).
+
+First seen 2026-10-20, recurred 3 times through 2026-12-07.
+
+Notes from each recurrence:
+
+- Separate occurrence of the same pattern from the other side: United bans agents and can cancel bot-made bookings, Amazon blocks shopping agents, agent request volume up 16x since February (Tunguz citing Cloudflare); companies are refusing inbound agent traffic rather than absorbing it.
+- Altman pitching $20 Dots to negotiate rates and chase refunds, while California's Right to Human Customer Service Act (Jan 1, 2027) guarantees a human within 15 minutes at $500M+ companies.
+
+**Status: not yet reviewed by Brian.**
