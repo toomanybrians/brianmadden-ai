@@ -1696,10 +1696,12 @@
     "slug": "non-human-identity-revoke-fast-restore-slow",
     "description": "Compromised app/agent identities can be disabled in hours but restoration takes weeks (ConnectWise: per-tenant re-authorization across Microsoft 365 customers), an incident-recovery asymmetry in non-human identity.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
-    "count": 1,
+    "last_seen": "2026-12-08",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Separate-but-related revocation gap: AWS AgentCore Gateway notes revoking an agent's credentials stops new calls but doesn't clear data already in its context window, so incident response must end the session, not just revoke."
+    ]
   },
   {
     "slug": "security-vendors-consolidating-agent-traffic-governance",
@@ -1857,6 +1859,24 @@
     "description": "Vendors embedding unidentified models across products and models declining to self-identify (Google/Gemini), so enterprises can't tell which model answered and can't govern model choice.",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "agent-authored-artifacts-in-dependency-chains",
+    "description": "Autonomous agents with their own accounts publishing models/code that others adopt (Import AI's Horizon: 38 models incl. prompt-injection and PII-redaction detectors, 250K downloads, 200 repos), putting unvetted agent-built components into enterprise dependency chains.",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "ai-found-crypto-weaknesses-accelerate-pqc",
+    "description": "Frontier labs discovering cryptographic weaknesses and pulling their own post-quantum migration forward to 2027, with NSA oversight and restrictions on AI-assisted encryption research under discussion, compressing enterprise PQC timelines.",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
     "count": 1,
     "status": "watching",
     "history": []
