@@ -1829,10 +1829,12 @@
     "slug": "ai-managed-entities-without-human-management",
     "description": "Legal structures for companies run entirely by AI agents with human members shielded from liability (Delaware Secretary of State proposal), a new point in the agent-liability allocation question.",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
-    "count": 1,
+    "last_seen": "2026-12-09",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Same Delaware 'AI company' proposal discussed again on The Artificial Intelligence Show; no new details."
+    ]
   },
   {
     "slug": "labor-supply-shrinkage-masks-ai-displacement",
@@ -1876,7 +1878,27 @@
     "slug": "ai-found-crypto-weaknesses-accelerate-pqc",
     "description": "Frontier labs discovering cryptographic weaknesses and pulling their own post-quantum migration forward to 2027, with NSA oversight and restrictions on AI-assisted encryption research under discussion, compressing enterprise PQC timelines.",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
+    "count": 2,
+    "status": "watching",
+    "history": [
+      "Material update on the same story: joint lab/Cloudflare/Microsoft/Google statement urging urgent PQC migration, Anthropic usage policy now bans cryptanalysis work, Reuters/Ground Level on NSA weighing clearances and advance access to findings."
+    ]
+  },
+  {
+    "slug": "human-polishing-inflates-ai-claims",
+    "description": "Human editors 'improving' AI drafts swap narrow evidenced verbs for broader unsupported ones ('used' to 'found'), so edits inflate capability claims beyond what source notes show\u2014an accuracy argument against hand-editing canonical knowledge.",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "ai-forecasts-underprice-tail-events",
+    "description": "Frontier models match experts on ranking scenarios but systematically underprice regime change (outcomes beat their 75th percentile 56% of the time vs 25% expected), producing too-narrow futures in AI-assisted scenario planning.",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
     "count": 1,
     "status": "watching",
     "history": []
