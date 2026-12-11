@@ -1820,10 +1820,12 @@
     "slug": "labs-buying-enterprise-operational-records",
     "description": "AI labs and data brokers paying businesses six to seven figures for multi-year operating records (micro1), turning a company's tacit operational knowledge into a sellable asset with no governance position on who decides to sell it.",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
-    "count": 1,
+    "last_seen": "2026-12-11",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Separate occurrence: Tacit Labs (a16z Series A) pays individual scientists to document research decisions and sells the resulting judgment traces as training/eval data to labs (LifeSciBench with OpenAI)."
+    ]
   },
   {
     "slug": "ai-managed-entities-without-human-management",
@@ -1869,20 +1871,23 @@
     "slug": "agent-authored-artifacts-in-dependency-chains",
     "description": "Autonomous agents with their own accounts publishing models/code that others adopt (Import AI's Horizon: 38 models incl. prompt-injection and PII-redaction detectors, 250K downloads, 200 repos), putting unvetted agent-built components into enterprise dependency chains.",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "count": 1,
+    "last_seen": "2026-12-11",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Claude Explore makes AI-built artifacts shareable org-wide (Klaviyo: 7,000+); copies silently inherit embedded business logic and sensitive data from the original."
+    ]
   },
   {
     "slug": "ai-found-crypto-weaknesses-accelerate-pqc",
     "description": "Frontier labs discovering cryptographic weaknesses and pulling their own post-quantum migration forward to 2027, with NSA oversight and restrictions on AI-assisted encryption research under discussion, compressing enterprise PQC timelines.",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-11",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Material update on the same story: joint lab/Cloudflare/Microsoft/Google statement urging urgent PQC migration, Anthropic usage policy now bans cryptanalysis work, Reuters/Ground Level on NSA weighing clearances and advance access to findings."
+      "Material update on the same story: joint lab/Cloudflare/Microsoft/Google statement urging urgent PQC migration, Anthropic usage policy now bans cryptanalysis work, Reuters/Ground Level on NSA weighing clearances and advance access to findings.",
+      "Paul Vixie argues labs should race to break current cryptography and disclose with lead time; Anthropic now bars all users, including vetted cyber program members, from AI cryptanalysis work."
     ]
   },
   {

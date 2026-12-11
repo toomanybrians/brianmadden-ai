@@ -919,3 +919,16 @@ Notes from each recurrence:
 - Altman pitching $20 Dots to negotiate rates and chase refunds, while California's Right to Human Customer Service Act (Jan 1, 2027) guarantees a human within 15 minutes at $500M+ companies.
 
 **Status: not yet reviewed by Brian.**
+
+## `ai-found-crypto-weaknesses-accelerate-pqc` — flagged 2026-12-11
+
+Frontier labs discovering cryptographic weaknesses and pulling their own post-quantum migration forward to 2027, with NSA oversight and restrictions on AI-assisted encryption research under discussion, compressing enterprise PQC timelines.
+
+First seen 2026-12-08, recurred 3 times through 2026-12-11.
+
+Notes from each recurrence:
+
+- Material update on the same story: joint lab/Cloudflare/Microsoft/Google statement urging urgent PQC migration, Anthropic usage policy now bans cryptanalysis work, Reuters/Ground Level on NSA weighing clearances and advance access to findings.
+- Paul Vixie argues labs should race to break current cryptography and disclose with lead time; Anthropic now bars all users, including vetted cyber program members, from AI cryptanalysis work.
+
+**Status: not yet reviewed by Brian.**
