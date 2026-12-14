@@ -1719,10 +1719,12 @@
     "slug": "proactive-agents-monitor-coworkers-shared-work",
     "description": "Always-on personal agents with shared-document access continuously watching colleagues' in-progress work without their knowledge or consent, turning read permissions into ambient coworker monitoring.",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
-    "count": 1,
+    "last_seen": "2026-12-14",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Claude Duet went GA in 150+ countries, watching email, calendar, and documents in the background and acting on its own cloud computer with fewer permission prompts."
+    ]
   },
   {
     "slug": "ai-paced-patching-causes-self-inflicted-outages",
@@ -1809,11 +1811,12 @@
     "slug": "cheap-ai-scrutiny-exposes-legacy-records",
     "description": "Near-free AI analysis making previously uneconomical audits routine, so existing records (financial books, old research, past decisions) become newly checkable after the fact (Mollick on petty embezzlement and pre-2026 papers).",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-04",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-14",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Mollick: always-on recording devices plus LLM review make stored interactions newly reviewable, since human review time was the only thing keeping recordings harmless."
+      "Mollick: always-on recording devices plus LLM review make stored interactions newly reviewable, since human review time was the only thing keeping recordings harmless.",
+      "Two separate cases: Blacklight flagged 500 papers using RNG output as data (20 in Nature); Handmer audited 86,000 Alzheimer's images for under $100 and found recycled images in 17 of the top 200 groups."
     ]
   },
   {
@@ -1842,11 +1845,12 @@
     "slug": "labor-supply-shrinkage-masks-ai-displacement",
     "description": "Net-negative immigration and a shrinking working-age population pushing US unemployment down despite weak hiring, making the unemployment rate a poor gauge of AI's labor impact through 2028 (Levanon/Brookings).",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-14",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Levanon update: unemployment at 4.0%, productivity ~10% above 2010s trend and concentrated in sectors with flat employment; Hard Reset disputes any AI productivity effect."
+      "Levanon update: unemployment at 4.0%, productivity ~10% above 2010s trend and concentrated in sectors with flat employment; Hard Reset disputes any AI productivity effect.",
+      "a16z cites demographic stagnation lowering the employment breakeven, and attributes entry-level hiring weakness partly to AI-generated application slop rather than automation."
     ]
   },
   {
@@ -1904,6 +1908,15 @@
     "description": "Frontier models match experts on ranking scenarios but systematically underprice regime change (outcomes beat their 75th percentile 56% of the time vs 25% expected), producing too-narrow futures in AI-assisted scenario planning.",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "defender-organizational-friction-vs-attacker-speed",
+    "description": "Attackers are limited by technical friction and defenders by organizational friction (Miessler), with METR showing agents win adversarial settings on volume, so giving defenders AI tools won't close a structural speed gap.",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
     "count": 1,
     "status": "watching",
     "history": []

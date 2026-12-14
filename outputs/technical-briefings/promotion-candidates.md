@@ -932,3 +932,29 @@ Notes from each recurrence:
 - Paul Vixie argues labs should race to break current cryptography and disclose with lead time; Anthropic now bars all users, including vetted cyber program members, from AI cryptanalysis work.
 
 **Status: not yet reviewed by Brian.**
+
+## `cheap-ai-scrutiny-exposes-legacy-records` — flagged 2026-12-14
+
+Near-free AI analysis making previously uneconomical audits routine, so existing records (financial books, old research, past decisions) become newly checkable after the fact (Mollick on petty embezzlement and pre-2026 papers).
+
+First seen 2026-12-02, recurred 3 times through 2026-12-14.
+
+Notes from each recurrence:
+
+- Mollick: always-on recording devices plus LLM review make stored interactions newly reviewable, since human review time was the only thing keeping recordings harmless.
+- Two separate cases: Blacklight flagged 500 papers using RNG output as data (20 in Nature); Handmer audited 86,000 Alzheimer's images for under $100 and found recycled images in 17 of the top 200 groups.
+
+**Status: not yet reviewed by Brian.**
+
+## `labor-supply-shrinkage-masks-ai-displacement` — flagged 2026-12-14
+
+Net-negative immigration and a shrinking working-age population pushing US unemployment down despite weak hiring, making the unemployment rate a poor gauge of AI's labor impact through 2028 (Levanon/Brookings).
+
+First seen 2026-12-04, recurred 3 times through 2026-12-14.
+
+Notes from each recurrence:
+
+- Levanon update: unemployment at 4.0%, productivity ~10% above 2010s trend and concentrated in sectors with flat employment; Hard Reset disputes any AI productivity effect.
+- a16z cites demographic stagnation lowering the employment breakeven, and attributes entry-level hiring weakness partly to AI-generated application slop rather than automation.
+
+**Status: not yet reviewed by Brian.**
