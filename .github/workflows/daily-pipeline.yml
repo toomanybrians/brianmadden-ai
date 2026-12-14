@@ -98,9 +98,9 @@ on:
   workflow_dispatch:
     inputs:
       source:
-        description: "Who started this run. The box's timer sends `timer`; leave as `manual` to force a run."
+        description: "Who started this run. The box's timer sends `timer`; leave as `manual` to force a run. `retry` is sent only by the retry job."
         type: choice
-        options: [manual, timer]
+        options: [manual, timer, retry]
         default: manual
 
 concurrency:
@@ -280,3 +280,22 @@ jobs:
         run: |
           gh workflow run check-docs.yml --ref main
           gh workflow run sync-to-cloudflare-kv.yml --ref main
+
+  # The box's runner has twice been told to shut down mid-ingest (2026-12-04
+  # at ~3 min in, 2026-12-09 at ~11 min in: "The runner has received a
+  # shutdown signal", step cancelled, nothing committed). Nothing in the
+  # repo caused it; the runner service on the box was stopped or restarted.
+  # Re-dispatch once when `run` is cancelled or fails. The new job queues
+  # until the runner is back. A `retry` run never retries, so this can't
+  # loop. Hosted runner, API only, like `guard`.
+  retry:
+    needs: run
+    if: ${{ always() && (needs.run.result == 'cancelled' || needs.run.result == 'failure') && inputs.source != 'retry' }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-dispatch the pipeline once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily-pipeline.yml --repo "${{ github.repository }}" --ref main -f source=retry

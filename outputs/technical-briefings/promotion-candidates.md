@@ -503,3 +503,458 @@ Notes from each recurrence:
 - 80,000 Hours says Anthropic's anti-distillation defenses cut harvestable data 90-99%, the same anti-distiller mechanism class, now framed as what decides how fast the Chinese open-weight floor improves.
 
 **Status: not yet reviewed by Brian.**
+
+## `agent-payment-directories-as-identity-layer` — flagged 2026-11-12
+
+Payments companies building verified business registries agents can pay by name (Stripe Pay handles), a commercial agent-identity layer separate from enterprise provisioning and consumer agent identities.
+
+First seen 2026-10-30, recurred 3 times through 2026-11-12.
+
+Notes from each recurrence:
+
+- Visa/BILL/BillTrust pilot with registered agents paying supplier invoices under buyer-scoped credentials, alongside AP2 and Stripe restricted tokens, extends the payments-side identity layer into B2B accounts payable.
+- Major North American banks blocked agents from initiating transactions starting Oct 13, while Fifth Third backs Stripe Treasury, which lets ChatGPT/Claude pay invoices—agent access to money routing through payment processors.
+
+**Status: not yet reviewed by Brian.**
+
+## `internal-agent-authority-corporate-coup-risk` — flagged 2026-11-12
+
+AI agents granted broad internal authority within a company's own R&D or executive functions, sidelining human decision-makers, framed as the likely first site of AI overreach before any broader societal-level risk.
+
+First seen 2026-09-04, recurred 3 times through 2026-11-12.
+
+Notes from each recurrence:
+
+- Anthropic reports Claude now leads 26% of its internal R&D work with ~30,000 concurrent agents; Dean Ball proposes governing at the firm level (e.g. share of unreviewed merged code) rather than per model.
+- Anthropic's S-1/A warns it may imminently meet its RSI threshold; Salesforce's SFR-AutoR&D shows the bounded version, with humans setting goal, compute budget, and eval criteria for autonomous R&D agents.
+
+**Status: not yet reviewed by Brian.**
+
+## `vendor-ai-adoption-metrics-manufactured` — flagged 2026-11-13
+
+AI adoption and engagement figures inflated by product design (Doctorow: most-used buttons replaced with AI prompts) and self-reported vendor growth stats without baselines, making external adoption benchmarks unreliable for enterprises.
+
+First seen 2026-11-05, recurred 3 times through 2026-11-13.
+
+Notes from each recurrence:
+
+- Salesforce's sales-agent ROI report rests on a 24-customer vendor-commissioned survey; Trovata's savings figures are vendor-reported case studies.
+- Anthropic's IPO prospectus carries customer self-reported figures with no baselines (Lilly 85%+ active engagement, Salesforce 151% effective output per developer), the same unbaselined vendor-stat pattern now inside a securities filing.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-exploit-generation-erodes-least-privilege` — flagged 2026-11-16
+
+AI exploit pipelines (OpenAI's 948 Linux root exploits at ~$1,279 each) making low-privilege access on unpatched systems functionally equivalent to root, weakening restricted-rights agent identity as a standalone control.
+
+First seen 2026-11-06, recurred 3 times through 2026-11-16.
+
+Notes from each recurrence:
+
+- Tunguz: a full simulated corporate break-in fell 99% in cost to ~$90 using open-weight GLM-5.3; a16z argues patching speed can't close the gap and protection must move off the device.
+- Related but distinct: the FBI ARTEX alert describes agent frameworks chaining known weaknesses to privileged access in under three hours, and credential revocation taking up to 60-90 minutes to propagate, so restricted-rights identity alone can't contain machine-speed abuse.
+
+**Status: not yet reviewed by Brian.**
+
+## `curated-memory-loses-to-raw-history-search` — flagged 2026-11-16
+
+Memory Tax benchmark: dedicated AI memory systems (63-84%) underperform plain search of raw chat history (90%) because summarization destroys retrievable detail, a challenge to curated-layer-only retrieval designs.
+
+First seen 2026-10-29, recurred 3 times through 2026-11-16.
+
+Notes from each recurrence:
+
+- Counter-evidence: Opinion AI reports an Anthropic test where adding connected notes raised accuracy over 350K files from 53% (file search alone) to 61%; secondhand and paywalled.
+- Counterpoint in a different setting: Nvidia research finds aggressive compaction of agent working state into a structured forward-looking briefing nearly matches full-history accuracy on SWE-bench while cutting context to ~7-9K tokens. That covers within-task state, not cross-session retrieval.
+
+**Status: not yet reviewed by Brian.**
+
+## `stolen-ai-provider-keys-as-billable-compute` — flagged 2026-11-17
+
+AI provider keys stolen (e.g., via a compromised LiteLLM gateway release) to buy model usage billed to the victim, with keys still working against the provider after the victim's app is offline—gateways as targets, not just control points.
+
+First seen 2026-10-26, recurred 3 times through 2026-11-17.
+
+Notes from each recurrence:
+
+- Gartner predicts 80% of companies with public-facing AI will face 'cost exhaustion' attacks inflating their AI bills by 2030—the AI bill as attack target, a separate mechanism from stolen keys.
+- Separate occurrences of the same pattern: a16z predicts commercial worms built to steal AI inference API keys, and AWS honeypots saw ARTEX agents stealing keys to compromise more AI model access.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-binary-reverse-engineering-of-legacy-apps` — flagged 2026-11-17
+
+Frontier models reverse-engineering compiled binaries and porting them (Gemini 4 Carbon's one-shot Theme Park port) as a third path for API-less legacy apps alongside wrapping and screen-driving.
+
+First seen 2026-11-11, recurred 3 times through 2026-11-17.
+
+Notes from each recurrence:
+
+- Separate occurrence of a related pattern: Fable 5.2 used to reverse-engineer and rebuild individual SaaS features from screenshots and screen recordings, so a subscription kept for one feature can be replaced by a custom rebuild.
+- A related but distinct path for legacy systems: AWS's mainframe Assembler-to-COBOL-to-Java method with AI-extracted business rules and SME review at each phase.
+
+**Status: not yet reviewed by Brian.**
+
+## `training-data-priced-as-inference-discount` — flagged 2026-11-17
+
+Meta formalizing a two-tier API price where steep discounts are traded explicitly for rights to train on customer prompts/completions — turning subsidized token pricing into a named, quantified data-currency mechanism.
+
+First seen 2026-09-04, recurred 3 times through 2026-11-17.
+
+Notes from each recurrence:
+
+- Sara Hooker frames enterprise data and customer interactions as what labs most want, and warns that giving it up trains a future competitor; this is the customer-side view of the same trade.
+- Karnofsky proposes usage or rate-limit bonuses for customers who opt into data retention, another way to trade price for data rights.
+
+**Status: not yet reviewed by Brian.**
+
+## `independent-per-user-agents-coordinate-worse` — flagged 2026-11-18
+
+Anthropic study: when each person's agent acts independently instead of one shared agent serving the team, groups stall, misallocate shared resources, and make unsupported claims about each other 2-3x more often, early evidence against everyone-brings-their-own-agent setups.
+
+First seen 2026-11-16, recurred 3 times through 2026-11-18.
+
+Notes from each recurrence:
+
+- Separate but related: AWS's multi-agent guide cites Stanford HAI work showing two models can perform worse together than alone, and documents meaning drift across plain-language agent handoffs.
+- Separate-but-similar: Anthropic argues one agent often beats a sprawl of specialized subagents built by different teams, a third source against fragmented agent setups.
+
+**Status: not yet reviewed by Brian.**
+
+## `agent-native-remote-desktop-executors` — flagged 2026-11-18
+
+Venture-funded remote desktop products built from the start for agents as well as humans (a16z's Phaze), competing for the governed agent-execution environment.
+
+First seen 2026-11-05, recurred 3 times through 2026-11-18.
+
+Notes from each recurrence:
+
+- Separate occurrence: Citrix's SecurSpaces positions itself as the governed execution environment for humans and agents, with a collaboration letting managed Claude agent workflows run inside it; Grok and Robinhood show consumer alternatives.
+- Separate-but-similar: Azure Agent Sandbox and Agent Grid (VM isolation, default-deny networking, runs on customer AKS) and Simon Willison's external sandbox with allow-list proxy compete for the governed agent-execution environment.
+
+**Status: not yet reviewed by Brian.**
+
+## `eval-sets-written-by-incumbent-model` — flagged 2026-11-18
+
+Evaluation datasets derived from the incumbent model's own outputs (Property Finder: 96.8%) structurally penalize replacements, creating lock-in through the answer key that biases model selection and routing.
+
+First seen 2026-10-28, recurred 3 times through 2026-11-18.
+
+Notes from each recurrence:
+
+- Related evaluation bias: AWS's AgentCore evaluator scored correct safety refusals as goal failures, and Stanford finds self-preference bias in LLM-as-judge persists in current models.
+- Separate-but-similar: Nubank found a simpler frontier-model-built customer simulator ranked the best agent version last, another case of the evaluation instrument biasing model selection.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-vuln-discovery-patch-rush-causes-outages` — flagged 2026-11-23
+
+AI-accelerated vulnerability discovery and patch-diff exploitation forcing rushed patching that itself breaks production systems (execs/NSA to Congress on November outages), the security response becoming the outage.
+
+First seen 2026-11-18, recurred 3 times through 2026-11-23.
+
+Notes from each recurrence:
+
+- CIO Journal quantifies the patch surge (Microsoft ~170 flaws/month a year ago to ~1,400 last month); Cybersecurity Dive repeats the bank CEO/NSA testimony to Congress.
+- CoreWeave's CISO and Humans on AI both attribute the November outage wave (Microsoft 365, FAA, banks, NSA) to rushed AI-driven patching; Microsoft's own recovery reroute extended its outage.
+
+**Status: not yet reviewed by Brian.**
+
+## `agent-purchase-errors-settle-silently` — flagged 2026-11-23
+
+Agent purchasing mistakes (Visa benchmark: 23.1% wrong-item buys, not fixed by pricier models) authenticate and settle as normal transactions, so payment systems can't detect them and dispute liability is unassigned.
+
+First seen 2026-11-19, recurred 3 times through 2026-11-23.
+
+Notes from each recurrence:
+
+- Liability getting assigned: Klarna carries bad-purchase risk itself, ChatGPT Wallet leaves it with merchants/issuers; AWS AgentCore IAM role separation caps spend but not intent; Salesforce survey shows 73% won't give agents payment credentials.
+- Visa benchmark detail: agents fail by not asking clarifying questions; liability splits with Amex covering registered-agent errors while JPMorgan and Wells Fargo shift risk to customers.
+
+**Status: not yet reviewed by Brian.**
+
+## `continuous-behavioral-trust-scoring-for-agents` — flagged 2026-11-23
+
+Agent and bot access moving from one-time identity verification to ongoing, published behavioral trust scores (Cloudflare's trust bands) with customer-set thresholds, a reputation model rather than an enterprise provisioning model.
+
+First seen 2026-10-19, recurred 3 times through 2026-11-23.
+
+Notes from each recurrence:
+
+- Cloudflare signed agents let infrastructure verify agent requests while the receiving business sets access rules; banks blocking password-based agents with regulator backing shows recognition being decided at the receiving end.
+- Deep View sponsor piece proposes tiered agent trust (Signed/Verified/Unknown/Spoofed) via Web Bot Auth, replacing binary bot blocking; adoption of signing still inconsistent.
+
+**Status: not yet reviewed by Brian.**
+
+## `capability-tier-triggers-data-retention-defaults` — flagged 2026-11-24
+
+Frontier models classified by capability tier (Anthropic's 'Covered Model' Fable 5.2) default to 30-day retention and human safety review by hosting-provider staff unless customers opt into zero retention, so a model upgrade changes data-handling terms.
+
+First seen 2026-11-10, recurred 3 times through 2026-11-24.
+
+Notes from each recurrence:
+
+- Adjacent angle: Karnofsky argues enterprise zero-retention terms leave AI incidents unattributable and proposes mandatory retention in secure environments.
+- Same Bedrock launch: Fable, Mythos, and Opus/Sonnet 5.5 move from ZDR exceptions to retained, misuse-scanned data with a customer-reviewed Safety Case, a further step in capability-tier-driven retention terms.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-displacement-deferred-to-next-recession` — flagged 2026-11-24
+
+AI-driven productivity gains with flat hours and record-low labor share suggest labor displacement will be locked in during the next downturn rather than appearing gradually (Labor Matters), tying the bubble-pop timing to workforce cuts.
+
+First seen 2026-11-09, recurred 3 times through 2026-11-24.
+
+Notes from each recurrence:
+
+- October jobs data shows AI-exposed professional services still growing while losses concentrate in document prep (-17% YoY) and call centers; laid-off AI-exposed workers take about a month longer to find new jobs.
+- Andrew Yang argues a recession gives employers cover for deferred AI cuts; Anthropic's 58-company study finds rare direct layoffs but reduced hiring at two-thirds of companies, consistent with deferral.
+
+**Status: not yet reviewed by Brian.**
+
+## `augmentation-dividend-failure-admissions` — flagged 2026-11-24
+
+AI-industry insiders (starting with Clara Shih) going on record that the 'automate rote work, redeploy staff to higher-value work' thesis they built products on hasn't actually materialized.
+
+First seen 2026-08-28, recurred 3 times through 2026-11-24.
+
+Notes from each recurrence:
+
+- Counterexample: Vercel's SDRs who supervised its inbound agent were promoted to outbound roles early, a documented case of redeployment actually happening.
+- Counterevidence: Anthropic's study finds deliberate reorganization that redeploys staff to AI bottleneck tasks delivered the highest value, though only about a tenth of uses gave employees reduced workload.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-output-convergence-erodes-differentiation` — flagged 2026-11-24
+
+Competent-but-generic AI output in hard-to-verify work (marketing, strategy) causes competitors using the same models to converge, a competitive cost distinct from output quality.
+
+First seen 2026-10-30, recurred 3 times through 2026-11-24.
+
+Notes from each recurrence:
+
+- Deferral study numbers: analysts adopted Claude's randomized priors 86% of the time, only 15% credited it, and Opus 4.8 made identical choices in 112 of 123 runs, so 'independent' reviews can share one hidden prior.
+- a16z finds consumer shopping agents pick the same product 73% of the time and all four converge in about 25% of cases.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-recommendations-as-software-supply-chain-attack-surface` — flagged 2026-11-24
+
+Attackers manufacturing trust signals (fake stars, forks, commit histories) so AI assistants recommend malicious tools, e.g. a fake Shopify MCP server surfacing in ChatGPT and Google AI Overview on ordinary queries.
+
+First seen 2026-10-16, recurred 3 times through 2026-11-24.
+
+Notes from each recurrence:
+
+- Adjacent: Cyera found 70 confirmed malicious skills in September, all carrying A or B security grades from a marketplace, so marketplace grades function as a false trust signal for natural-language payloads.
+- Wharton's 26,000 tests: one outside source or one injected memory sentence redirects most models' picks, and tool-call bundling changes outcomes, widening the manipulable surface beyond fake trust signals.
+
+**Status: not yet reviewed by Brian.**
+
+## `agent-access-blocked-to-protect-upsell-margins` — flagged 2026-11-25
+
+Consumer businesses (United, Amazon) blocking customers' AI agents because agents skip upsells, ads, and add-ons, while flat-fee platforms (Shopify) open to them; whether to admit agents becomes a pricing and business-model decision, not just a security one.
+
+First seen 2026-11-16, recurred 3 times through 2026-11-25.
+
+Notes from each recurrence:
+
+- United banned personal AI agents from completing transactions, framed as data protection, transaction control, and losing sales to agent intermediaries (TechTarget).
+- Google makes agent access to Workspace a metered, MCP-only channel with a paid Scaled tier, and Amazon's World Product Graph plus Meta's Muse routing shoppers to Walmart continue the consumer block-and-counterblock fight; admitting agents is a pricing decision at platform scale too.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-memory-demand-raises-endpoint-hardware-costs` — flagged 2026-11-26
+
+DRAM makers diverting output to HBM for AI accelerators (700% DRAM price rise, 40% of output locked to OpenAI) adds 8-15% to laptop and phone prices, cutting against local/endpoint AI economics.
+
+First seen 2026-11-23, recurred 3 times through 2026-11-26.
+
+Notes from each recurrence:
+
+- Spreads to servers: Dell, HPE, Lenovo, and Supermicro raising AI server prices 25-45% on existing contracts as memory costs rise 400%+ since 2024 (CIO Journal); counterpoint is 128GB MacBook Pros running 70B-class models locally.
+- Nate B. Jones adds the mechanism (agent workloads consume DDR5/LPDDR server memory, competing with consumer devices), DDR5 contract price $8.70 to $48 in 11 months, memory at 54% of budget-phone parts cost, Gartner +17% PC prices, Micron expecting tighter supply through 2028.
+
+**Status: not yet reviewed by Brian.**
+
+## `llm-api-traffic-as-intrusion-indicator` — flagged 2026-11-30
+
+FBI listing LLM API endpoints as indicators of compromise, making unexpected outbound AI API calls a SOC hunting target and raising the value of knowing which AI traffic is sanctioned.
+
+First seen 2026-11-18, recurred 3 times through 2026-11-30.
+
+Notes from each recurrence:
+
+- NY Post mainstream pickup of the same FBI ARTEX FLASH advisory covered yesterday; no new indicator detail.
+- Separate but similar: Google threat intel says AI attack tools leave noisy behavioral fingerprints (retries, request bursts, hallucinated targets) that defenders can detect, alongside a 1.3-second agentic admin takeover via ARTEX.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-expands-senior-management-span-of-control` — flagged 2026-12-01
+
+AI used by executives to monitor the whole firm directly, as an easier alternative to org redesign—visibility feeding centralization rather than the knowledge factory.
+
+First seen 2026-10-26, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Anthropic's Claude Enterprise 'smart reports' give employers per-employee and per-team AI-usage efficiency analytics, AI-sourced visibility into individual workers rather than into AI activity.
+- Separate occurrence of a similar pattern: Mollick's 'organizational operating system' would remove the 5-6 direct report limit, framed as coordination rather than executive monitoring.
+
+**Status: not yet reviewed by Brian.**
+
+## `security-vendors-consolidating-agent-traffic-governance` — flagged 2026-12-01
+
+Network/endpoint security incumbents buying their way into agent governance (CrowdStrike-Zscaler $43.9B pitched at agent-to-data traffic, Palo Alto-Applied Compute $4.5B), with proxy-centric architectures claiming a layer Brian argues can't see content.
+
+First seen 2026-11-24, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Cybersecurity Dive repeats the CrowdStrike-Zscaler $43.9B deal amid AI-enabled campaigns; no new detail on architecture.
+- Same CrowdStrike-Zscaler deal reported again; new separate data point is Workday buying agentic identity platform C1.ai for $850M.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-paced-patching-causes-self-inflicted-outages` — flagged 2026-12-01
+
+AI-compressed discovery-to-exploit timelines forcing rushed patches that break production systems (reported FAA, Outlook, iCloud, Chase outages) while incident-response capacity runs out.
+
+First seen 2026-11-25, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- ResilientCyber thread argues AI vuln discovery (Mythos) raises a 'security poverty line' only well-funded orgs can clear, fixes applied faster than they can be reviewed, open-source repos going private; Cybersecurity Dive repeats the OpenAI/Cisco temporary-block framework and 22 Check Point compromises.
+- SemiAnalysis attributes a ~4-day NSA outage and an FAA ground stop to rushed patches; Miessler adds incident response firms turning customers away.
+
+**Status: not yet reviewed by Brian.**
+
+## `neocloud-infrastructure-security-baseline-gap` — flagged 2026-12-01
+
+SemiAnalysis's ClusterMAX audit found widespread, basic security failures (open management networks, shared root SSH, no tenant isolation) across neocloud GPU providers, independent of any agent-behavior story — a compute-layer governance gap distinct from agent identity or workspace control.
+
+First seen 2026-08-31, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Not the same audit: CoreWeave bonds at 15-16% and neoclouds down 30-40% show financial rather than security fragility at the same layer; weak touch.
+- Dragos audit found inference providers on OpenRouter not honoring zero-data-retention claims; 125 endpoints stripped of the label, some providers delisted.
+
+**Status: not yet reviewed by Brian.**
+
+## `zero-data-retention-blinds-incident-attribution` — flagged 2026-12-01
+
+Enterprise zero-data-retention terms delete every AI interaction log, so a serious AI-caused incident could be impossible to attribute (Karnofsky), setting privacy against incident forensics.
+
+First seen 2026-11-17, recurred 3 times through 2026-12-01.
+
+Notes from each recurrence:
+
+- Bedrock Trusted Access (Anthropic EFS/EDC) replaces ZDR exceptions (guaranteed only through June 30, 2027) with retention in customer-owned S3 under customer keys, reviewed by the customer's own team, which partly restores incident forensics.
+- Inverse angle: ZDR claims themselves turn out to be unverified and sometimes false, per the OpenRouter/Dragos audit.
+
+**Status: not yet reviewed by Brian.**
+
+## `knowledge-output-outpaces-institutional-absorption` — flagged 2026-12-02
+
+AI generating verified results faster than institutions can absorb or review them (Left to Solve's thousands of daily Lean proofs, an unread 17M-line Riemann proof), an institutional-scale version of the human absorption limit.
+
+First seen 2026-11-30, recurred 3 times through 2026-12-02.
+
+Notes from each recurrence:
+
+- Separate occurrence: Doctorow on open-source maintainers drowned by plausible AI-generated patches while the user-to-maintainer pipeline thins.
+- Enterprise version: Anthropic's customer study names 'too much AI output to verify' as the top adoption bottleneck, and a Sonar survey finds 76% of devs say AI code generation outpaces verification capacity.
+
+**Status: not yet reviewed by Brian.**
+
+## `federal-labor-data-cannot-measure-ai-job-effects` — flagged 2026-12-02
+
+Federal labor statistics (lagging SOC codes, unjoinable CPS/JOLTS/OEWS, falling response rates) can't measure AI's effect on specific occupations, leaving vendor and company data as the main evidence on AI and jobs.
+
+First seen 2026-10-29, recurred 3 times through 2026-12-02.
+
+Notes from each recurrence:
+
+- Partial counterpoint: the October BLS report did surface occupation-level signal (document-preparation services -17% YoY, call centers -4.7%), though it can't attribute it to AI.
+- Today's job-impact evidence is all vendor or company data: Anthropic's own customer interviews (two-thirds hiring less), Ramp spend data, and an SHL survey on AI replacement and rehiring.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-client-hosts-apps-invisible-to-os-controls` — flagged 2026-12-03
+
+AI clients hosting user-generated apps inside their own process (Claude artifacts installed as desktop apps), so OS permission controls and app-store review see only the AI client, not the individual apps running in it.
+
+First seen 2026-11-27, recurred 3 times through 2026-12-03.
+
+Notes from each recurrence:
+
+- Same Claude install-as-app launch as yesterday; new detail that it's disabled for Enterprise, HIPAA, and zero-data-retention accounts, so exposure is personal-plan users.
+- Stokes describes Claude artifacts as full hosted apps with session state and local storage, plus a CRO building and discarding a one-off app mid-meeting.
+
+**Status: not yet reviewed by Brian.**
+
+## `deterministic-rules-decide-over-model-judgment` — flagged 2026-12-07
+
+Systems that limit models to answering scoped questions or proposing hypotheses while deterministic rules or tests make the final decision (AWS Greenlight, AWS Continuum's sandbox-verified patches, Miessler's Deeds with 112 rules over 44 model questions).
+
+First seen 2026-12-02, recurred 3 times through 2026-12-07.
+
+Notes from each recurrence:
+
+- Salesforce frames its whole agent strategy as pairing probabilistic AI reasoning with deterministic systems of record, and meters execution separately from free schema discovery.
+- Harness patterns where scored rules (frequency x severity thresholds, missing-source blocks) decide merge and distribution instead of model judgment.
+
+**Status: not yet reviewed by Brian.**
+
+## `personal-agents-inflate-inbound-service-demand` — flagged 2026-12-07
+
+Consumer agents that retry persistently, call multiple vendors at once, and fall back to phone when APIs fail could raise enterprise contact-center and service load rather than lowering it (Salesforce claim).
+
+First seen 2026-10-20, recurred 3 times through 2026-12-07.
+
+Notes from each recurrence:
+
+- Separate occurrence of the same pattern from the other side: United bans agents and can cancel bot-made bookings, Amazon blocks shopping agents, agent request volume up 16x since February (Tunguz citing Cloudflare); companies are refusing inbound agent traffic rather than absorbing it.
+- Altman pitching $20 Dots to negotiate rates and chase refunds, while California's Right to Human Customer Service Act (Jan 1, 2027) guarantees a human within 15 minutes at $500M+ companies.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-found-crypto-weaknesses-accelerate-pqc` — flagged 2026-12-11
+
+Frontier labs discovering cryptographic weaknesses and pulling their own post-quantum migration forward to 2027, with NSA oversight and restrictions on AI-assisted encryption research under discussion, compressing enterprise PQC timelines.
+
+First seen 2026-12-08, recurred 3 times through 2026-12-11.
+
+Notes from each recurrence:
+
+- Material update on the same story: joint lab/Cloudflare/Microsoft/Google statement urging urgent PQC migration, Anthropic usage policy now bans cryptanalysis work, Reuters/Ground Level on NSA weighing clearances and advance access to findings.
+- Paul Vixie argues labs should race to break current cryptography and disclose with lead time; Anthropic now bars all users, including vetted cyber program members, from AI cryptanalysis work.
+
+**Status: not yet reviewed by Brian.**
+
+## `cheap-ai-scrutiny-exposes-legacy-records` — flagged 2026-12-14
+
+Near-free AI analysis making previously uneconomical audits routine, so existing records (financial books, old research, past decisions) become newly checkable after the fact (Mollick on petty embezzlement and pre-2026 papers).
+
+First seen 2026-12-02, recurred 3 times through 2026-12-14.
+
+Notes from each recurrence:
+
+- Mollick: always-on recording devices plus LLM review make stored interactions newly reviewable, since human review time was the only thing keeping recordings harmless.
+- Two separate cases: Blacklight flagged 500 papers using RNG output as data (20 in Nature); Handmer audited 86,000 Alzheimer's images for under $100 and found recycled images in 17 of the top 200 groups.
+
+**Status: not yet reviewed by Brian.**
+
+## `labor-supply-shrinkage-masks-ai-displacement` — flagged 2026-12-14
+
+Net-negative immigration and a shrinking working-age population pushing US unemployment down despite weak hiring, making the unemployment rate a poor gauge of AI's labor impact through 2028 (Levanon/Brookings).
+
+First seen 2026-12-04, recurred 3 times through 2026-12-14.
+
+Notes from each recurrence:
+
+- Levanon update: unemployment at 4.0%, productivity ~10% above 2010s trend and concentrated in sectors with flat employment; Hard Reset disputes any AI productivity effect.
+- a16z cites demographic stagnation lowering the employment breakeven, and attributes entry-level hiring weakness partly to AI-generated application slop rather than automation.
+
+**Status: not yet reviewed by Brian.**
