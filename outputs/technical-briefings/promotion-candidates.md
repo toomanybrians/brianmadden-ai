@@ -958,3 +958,16 @@ Notes from each recurrence:
 - a16z cites demographic stagnation lowering the employment breakeven, and attributes entry-level hiring weakness partly to AI-generated application slop rather than automation.
 
 **Status: not yet reviewed by Brian.**
+
+## `model-weight-tampering-as-supply-chain-risk` — flagged 2026-12-15
+
+Post-release weight edits (Microsoft's Lazarus: <10 dormant neurons, no retraining, passes safety evals) make model weight provenance and diffing a requirement for anyone self-hosting or swapping models.
+
+First seen 2026-11-11, recurred 3 times through 2026-12-15.
+
+Notes from each recurrence:
+
+- Separate occurrence of a similar pattern: GuardRailNow reports a hobbyist turning an open Qwen model into a hostile persona by manipulating two neurons directly, without retraining.
+- Separate occurrence: Microsoft Research had Claude edit open weights directly, removing refusal by changing 0.04-0.39% of weights with benchmarks intact; an abliterated Kimi K3.1 Pro is marketed as outperforming the stock model.
+
+**Status: not yet reviewed by Brian.**

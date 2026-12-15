@@ -1540,11 +1540,12 @@
     "slug": "model-weight-tampering-as-supply-chain-risk",
     "description": "Post-release weight edits (Microsoft's Lazarus: <10 dormant neurons, no retraining, passes safety evals) make model weight provenance and diffing a requirement for anyone self-hosting or swapping models.",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-15",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Separate occurrence of a similar pattern: GuardRailNow reports a hobbyist turning an open Qwen model into a hostile persona by manipulating two neurons directly, without retraining."
+      "Separate occurrence of a similar pattern: GuardRailNow reports a hobbyist turning an open Qwen model into a hostile persona by manipulating two neurons directly, without retraining.",
+      "Separate occurrence: Microsoft Research had Claude edit open weights directly, removing refusal by changing 0.04-0.39% of weights with benchmarks intact; an abliterated Kimi K3.1 Pro is marketed as outperforming the stock model."
     ]
   },
   {
@@ -1857,10 +1858,12 @@
     "slug": "agent-cost-attribution-standards",
     "description": "Agent spend getting its own accounting plumbing (Chargebee's open AUDR standard modeled on telecom call detail records, AWS agent-hour reporting by cost center), with individual-level usage logs exposed by default.",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "count": 1,
+    "last_seen": "2026-12-15",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "AWS Bedrock Gateway ties every model request to an SSO identity with per-user and per-group dollar budgets that hard-stop and log to CloudTrail; Agent Registry adds per-agent cost and ownership."
+    ]
   },
   {
     "slug": "unlabeled-models-inside-vendor-products",
@@ -1916,7 +1919,27 @@
     "slug": "defender-organizational-friction-vs-attacker-speed",
     "description": "Attackers are limited by technical friction and defenders by organizational friction (Miessler), with METR showing agents win adversarial settings on volume, so giving defenders AI tools won't close a structural speed gap.",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
+    "count": 2,
+    "status": "watching",
+    "history": [
+      "Accenture survey: 70% of orgs still require a human on every security decision and only 15% can contain and recover; co-author says controls were designed at human speed and proposes ER-style triage."
+    ]
+  },
+  {
+    "slug": "insurance-as-agent-governance-control",
+    "description": "Liability insurance substituting for human review of agent work (Crosby cut lawyer review of a fifth of AI output after a $5M policy) and proposed as a market-priced pacing mechanism for frontier deployment (Dean Ball).",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "tacit-knowledge-capture-reused-to-train-automation",
+    "description": "Worker-recorded tacit knowledge captured for training guides (Squint head-camera footage) being reused to train humanoid robots that automate the same workers, with unions objecting and no consent or ownership framework.",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
     "count": 1,
     "status": "watching",
     "history": []
