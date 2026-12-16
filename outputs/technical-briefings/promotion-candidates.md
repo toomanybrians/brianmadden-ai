@@ -971,3 +971,68 @@ Notes from each recurrence:
 - Separate occurrence: Microsoft Research had Claude edit open weights directly, removing refusal by changing 0.04-0.39% of weights with benchmarks intact; an abliterated Kimi K3.1 Pro is marketed as outperforming the stock model.
 
 **Status: not yet reviewed by Brian.**
+
+## `agent-systems-accrete-unpruned-process` — flagged 2026-12-16
+
+Autonomous multi-agent systems accumulating rules, approvals, and content without ever pruning (Mollick: 204-section, 87,500-word rulebook throttling output; a 182-page paper with nothing cut), with critics that catch errors but not bloat.
+
+First seen 2026-11-10, recurred 3 times through 2026-12-16.
+
+Notes from each recurrence:
+
+- Multi-agent coding workflow where a one-line retry fix ballooned to 918 added lines; the fix was an explicit rule for when review must end.
+- Anthropic's internal report: one agent team generated 61,435 internal approval requests in a single day for routine tasks.
+
+**Status: not yet reviewed by Brian.**
+
+## `agent-shaped-infrastructure-load` — flagged 2026-12-16
+
+Agents producing structurally different steady-state infrastructure load than humans (29x DB queries on MotherDuck, 20x branches and 50x rollbacks on Neon, bots at 57.4% of web requests), breaking capacity plans and rate limits built for human usage.
+
+First seen 2026-12-01, recurred 3 times through 2026-12-16.
+
+Notes from each recurrence:
+
+- AWS says agents query in parallel at machine speed, often hundreds of queries per question, and is redesigning Aurora (branching, cluster groups) around that load.
+- Tunguz: agents send ~80% of OpenRouter tokens with traffic unlike humans; Anthropic says 99%+ of internal messages involve an agent, mostly agent-to-agent.
+
+**Status: not yet reviewed by Brian.**
+
+## `cross-model-output-homogenization` — flagged 2026-12-16
+
+Writing and creative output converging on one recognizable AI style across people and across models ('Claudyceps', near-identical RPG themes from different models), a risk for organizations rendering everything from shared canon through the same models.
+
+First seen 2026-11-30, recurred 3 times through 2026-12-16.
+
+Notes from each recurrence:
+
+- Linas Beliūnas argues investors using the same AI tools converge on the same deals, a decision-level version of the pattern.
+- Willison reports near-identical visual styles from separate Astra prompts; Mollick notes the bells-and-echoes habit shared across models.
+
+**Status: not yet reviewed by Brian.**
+
+## `proactive-agents-monitor-coworkers-shared-work` — flagged 2026-12-16
+
+Always-on personal agents with shared-document access continuously watching colleagues' in-progress work without their knowledge or consent, turning read permissions into ambient coworker monitoring.
+
+First seen 2026-11-25, recurred 3 times through 2026-12-16.
+
+Notes from each recurrence:
+
+- Claude Duet went GA in 150+ countries, watching email, calendar, and documents in the background and acting on its own cloud computer with fewer permission prompts.
+- Claude Duet, OpenAI Dots, and Gemini Minis ship always-on proactive agents to business accounts; Google's agent added calendar events without clear permission.
+
+**Status: not yet reviewed by Brian.**
+
+## `agent-cost-attribution-standards` — flagged 2026-12-16
+
+Agent spend getting its own accounting plumbing (Chargebee's open AUDR standard modeled on telecom call detail records, AWS agent-hour reporting by cost center), with individual-level usage logs exposed by default.
+
+First seen 2026-12-07, recurred 3 times through 2026-12-16.
+
+Notes from each recurrence:
+
+- AWS Bedrock Gateway ties every model request to an SSO identity with per-user and per-group dollar budgets that hard-stop and log to CloudTrail; Agent Registry adds per-agent cost and ownership.
+- AI Show hosts propose an 'AI value engineer' role translating subscription/seat/credit/token pricing into a standardized cost per task, alongside Nadella's outcome-first routing framework.
+
+**Status: not yet reviewed by Brian.**
