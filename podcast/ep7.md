@@ -24,8 +24,8 @@ model: claude-sonnet-5-5
 - **YouTube:** https://youtu.be/DzjPNi69HLc
 - **Show home:** https://citrixaihotsheet.riverside.com/
 - **Apple Podcasts (show):** https://podcasts.apple.com/us/podcast/citrix-ai-hotsheet/id1896776524
-- **Spotify (show):** https://open.spotify.com/show/033jRLrUknFhvyEVCgzc3f
-- **Amazon Music (show):** https://music.amazon.com/podcasts/c527d556-b9a1-42e9-b4f8-88062d81af4f/citrix-ai-hotsheet
+- **Spotify:** https://open.spotify.com/episode/4RPoRO1OPHuIDrI3DIZqUH
+- **Amazon Music:** https://music.amazon.com/podcasts/c527d556-b9a1-42e9-b4f8-88062d81af4f/episodes/1c6972e1-1de5-42b9-b86d-964edd7a0e5e/citrix-ai-hotsheet-knowledge-worker-agents-2026-in-review-and-what-ai-means-for-encryption
 
 ## Description
 
