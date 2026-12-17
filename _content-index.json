@@ -1,5 +1,12 @@
 [
   {
+    "title": "Citrix AI Hotsheet EP 7: Knowledge worker agents, 2026 in review, and what AI means for encryption",
+    "url": "https://youtu.be/DzjPNi69HLc",
+    "date": "2026-12-16",
+    "type": "podcast",
+    "description": "Citrix AI Hotsheet, Episode 7. Dave demos Citrix's open source knowledge worker agent on SecurSpaces, an IDE for knowledge work, and connects Brian's public second brain to it live over MCP. Then 2026 in review (right on direction, wrong on speed; the SaaSpocalypse; AI slop and PowerPoint karaoke) and the post-quantum scare: confidentiality versus identity, why root CAs are the target, and why cryptography becomes an ongoing job for IT."
+  },
+  {
     "title": "Citrix AI Hotsheet EP 6: Why AI agents aren't in the enterprise yet",
     "url": "https://youtu.be/79A2YHUAzfQ",
     "date": "2026-10-16",

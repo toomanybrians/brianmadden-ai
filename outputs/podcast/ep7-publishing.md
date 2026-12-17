@@ -46,7 +46,7 @@ Candidates:
 
 YouTube title (platform titles drop the "EP N:" prefix in past episodes; shorter is better for search): *Knowledge worker agents, 2026 in review, and what AI means for encryption*
 
-Brian's final call: _(pending)_
+Brian's final call: published as "Knowledge worker agents, 2026 in review, and what AI means for encryption" (no "EP 7:" prefix on Riverside or YouTube).
 
 ## SHORT (201 chars)
 

@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "generated": "2026-11-06",
+  "generated": "2026-12-17",
   "description": "Machine-readable index of all files in the brianmadden.ai expert knowledge module. Designed for MCP server consumption.",
-  "total_files": 129,
-  "total_words": 300663,
+  "total_files": 130,
+  "total_words": 311384,
   "files": [
     {
       "path": "AGENTS.md",
@@ -38,7 +38,7 @@
       "authority_level": null,
       "file_type": null,
       "tags": [],
-      "word_count": 3870,
+      "word_count": 3962,
       "staleness_threshold": null
     },
     {
@@ -730,11 +730,46 @@
       ]
     },
     {
+      "path": "podcast/ep7.md",
+      "title": "EP 7: Knowledge worker agents, 2026 in review, and what AI means for encryption",
+      "authority_level": 5,
+      "file_type": "podcast",
+      "tags": [
+        "knowledge-worker-agent",
+        "securspaces",
+        "second-brain",
+        "agent-harness",
+        "opencode",
+        "mcp",
+        "knowledge-factory",
+        "enterprise-ai",
+        "year-in-review-2026",
+        "saaspocalypse",
+        "ai-slop",
+        "post-quantum-cryptography",
+        "encryption",
+        "enterprise-security",
+        "patch-velocity",
+        "computer-use"
+      ],
+      "word_count": 10476,
+      "staleness_threshold": "stable",
+      "date": "2026-12-16",
+      "format": "Podcast (Brian's own show)",
+      "show": "Citrix AI Hotsheet",
+      "hosts": [
+        "Brian Madden",
+        "Dave Brear"
+      ]
+    },
+    {
       "path": "podcast/index.md",
       "title": "Citrix AI Hotsheet — Brian Madden's podcast",
       "authority_level": 5,
       "file_type": "podcast",
       "tags": [
+        "knowledge-worker-agent",
+        "post-quantum-cryptography",
         "computer-using-agents",
         "second-brain",
         "context-vault",
@@ -745,7 +780,7 @@
         "knowledge-factory",
         "harness-engineering"
       ],
-      "word_count": 842,
+      "word_count": 995,
       "staleness_threshold": "stable"
     },
     {
