@@ -69,22 +69,22 @@ correct it where Brian's intent differs.
   has no `## Chapters`; EP3's chapter list still carries a "to be verified
   before YouTube upload" note. They predate the template below.
 
-## Two canonical links, two audiences — not one either/or
+## Two canonical links, two audiences (Riverside canonical from EP7)
 
-- **Substack (`brianmadden.ai/p/...`) is the canonical link for humans.**
-  Full formatting, no character limit, comments, already the polished
-  site people land on from a podcast player. This is what goes in
-  Riverside's description, YouTube's description, and everywhere else a
-  listener might click.
+- **From EP7 (Brian's call, 2026-12-17): the Riverside episode page is the
+  canonical link for humans.** It lives on infrastructure the show owns
+  (Citrix's account), not a personal newsletter that may not outlast
+  Brian's time at Citrix. Everything that points a listener "home" points
+  there. Riverside's limits (below) mean the page is thin: a description,
+  chapters and a raw transcript. The full cleaned transcript lives in
+  this repo.
+- **Substack is optional cross-posting for subscribers, not canonical.**
+  EP1-6 were published with Substack as canonical and keep that link in
+  their files; don't rewrite them.
 - **This repo (`podcast/epN.md`) is the canonical source for AI/machine
   consumption.** Per `CLAUDE.md`: *"This repo is built for AI consumption
   via MCP. The primary audience is other AI systems, not humans browsing
-  files."* Never send a human listener here as "the show notes page" —
-  raw markdown on GitHub is a worse experience than the Substack post,
-  and it fights the repo's own stated purpose.
-
-Don't relitigate this per episode. Both links get filled in; neither
-replaces the other.
+  files."* Never send a human listener here as "the show notes page."
 
 ## Riverside's real constraints (confirmed 2026-09-02, see BUILD.md)
 
@@ -184,18 +184,96 @@ Working draft for an in-progress episode → `outputs/podcast/epNN-publishing.md
   count — see the caveat above. Not urgent per Brian's 2026-09-02 call
   on Riverside's rich-text field.
 
+## Transcript clean-up (from Riverside's raw export)
+
+Added 2026-12-17 (EP7, the first episode cleaned here from the raw file).
+Riverside's export is one line per speaker utterance with `(mm:ss.mmm)`
+stamps, interleaved backchannel ("Yeah.", "Mm-hmm."), stutters ("the the
+the"), and phonetic errors. The pass that produced EP7:
+
+1. **Mechanical pass.** Strip timestamps (keep them in a side map for
+   chapters), drop turns of four words or fewer, collapse repeated
+   function words, merge consecutive turns by the same speaker. Riverside
+   sometimes splits one sentence across a turn boundary ("load the whole"
+   / "thousand notes"); rejoin those by hand.
+2. **Light edit, not a rewrite.** Remove false starts, fillers and
+   stutters; fix grammar only where the spoken sentence collapses; keep
+   each host's voice and the "I was wrong" beats (they're the show). Match
+   EP1-6: bold speaker line, paragraphs, no timestamps in the transcript.
+3. **Fix names and terms.** Known Riverside errors: Brian "Baden", Dave
+   "Brer", "Hot Sheet" (→ Hotsheet), "Secure Spaces" (→ SecurSpaces),
+   "net scalars" (→ NetScalers), "Daz" (→ DaaS), "citrus.com" (→
+   citrix.com), "open code" (→ OpenCode), "Excalibur" (→ Excalidraw),
+   "Saspocalypse". Check product and model names against press coverage
+   when the hosts cite news (EP7: Skydive was verified).
+4. **Don't guess at the unintelligible.** Where Riverside's text is
+   garbled and context doesn't settle it, drop the fragment or keep the
+   minimal reading, and list it in a "check by ear" section of the
+   publishing doc so Brian can verify against the audio.
+5. **Cut the pre-roll** (timer talk before "Hello") and compute chapter
+   times relative to the greeting, assuming the video is trimmed there.
+   State that assumption in the publishing doc.
+
+## Thumbnails (1280 x 720)
+
+Generator: `scripts/podcast_thumbnail.py` (usage in its docstring). Layout,
+settled 2026-12-17 after comparing a mint-field and a quote-first option:
+a Cobalt 70 show bar across the top with everything on one baseline (white
+Citrix wordmark, "AI Hotsheet" in live type, "with Brian Madden & Dave
+Brear", a mint "Episode N" pill at right), then the headline, then both
+speakers cut out (macOS Vision) at the same face size along the bottom with
+speech bubbles carrying real quotes from the episode (one funny line each,
+verbatim from the transcript). The show name is live type, not the cover
+art, because the cover art is unreadable at thumbnail size. Pass a clean
+still of each speaker (crop off Riverside's frame). Left/right follows the
+byline (Brian, then Dave). Logo files: `podcast/assets/citrix-logo-white.svg`
+and `.png`. EP7 quotes: "Right on direction, wrong on speed." and "Have you
+even read this?". YouTube overlays a duration badge bottom-right, so keep
+text out of that corner.
+
+House rules, distilled from Citrix's brand guidance (the guide itself is
+private and does not live in this repo):
+
+- **Fonts:** Funnel Display SemiBold for headlines (Medium in bubbles),
+  Public Sans (Regular or Medium, never Bold or heavier) for everything
+  else. Both are open-source Google Fonts, installed in `~/Library/Fonts`.
+  Headline tracking -2%, line height about 110%.
+- **Colors:** Cobalt 50 `#0045DB` background, Mint 40 `#71FD95` spot color,
+  white text, Cobalt 70 `#00236E` for text inside white bubbles. Canvas 20
+  `#F3EEE8` is a fine extra. At least one core color, no more than four hues
+  in total, no gradients, keep text/background contrast high.
+- **Headline:** sentence case, ends with a period, spot color on the key
+  words (the brand's own "Citrix secures the work." treatment).
+- **Logo:** the official Citrix wordmark, white or black only, never
+  recolored, stretched, effected or put in a shape, with clear space around
+  it and at least 20 px tall. White on Cobalt here. Keep it off busy photos.
+- **Patterns:** brand patterns are fine as background texture but never
+  with text over them and never mixed colors. We skip them; add one only
+  from the official pattern library.
+- **Faces:** cut-outs sit on flat color, never under text.
+
 ## Publish checklist (episode level)
 
-1. Record (Riverside).
-2. Draft `outputs/podcast/epNN-publishing.md` directly in this repo —
-   title options, all description variants, chapters, links checklist.
-3. Publish the Substack show notes first (canonical link) — captures the
-   URL every other platform's description points at.
-4. Upload to YouTube; paste the LONG description and chapters; capture
-   the URL.
-5. Publish on Riverside; paste the RIVERSIDE description (budget-checked
-   against the live counter, not just the reconstructed formula); capture
-   the episode URL.
+Order changed 2026-12-17: Riverside's YouTube integration now works,
+so publishing is one step from Riverside. Limits in the live forms:
+Riverside description 4,500 characters, YouTube 5,000, thumbnail
+1280 x 720.
+
+1. Record (Riverside); trim; export the final MP3.
+2. Timestamp the MP3 locally: `mlx_whisper <mp3> --model
+   mlx-community/whisper-large-v3-turbo --language en --word-timestamps
+   True --output-format json` (about 4 minutes for an hour on this
+   machine). Align the Riverside transcript to its word times by
+   sequence-matching words; that gives exact chapter times and shows
+   where Riverside and Whisper agree on garbled audio.
+3. Draft `outputs/podcast/epNN-publishing.md` and `epNN-draft.md` in this
+   repo: title options, one plain-text DESCRIPTION with chapters (used
+   for both Riverside and YouTube), links checklist, cleaned transcript,
+   thumbnail (`outputs/podcast/epNN-thumbnail.png`, via
+   `scripts/podcast_thumbnail.py`).
+4. Publish from Riverside (it pushes to YouTube). Check that YouTube kept
+   the chapters.
+5. Capture the Riverside episode URL and the YouTube URL.
 6. Verify Apple Podcasts / Spotify / Amazon Music picked it up via RSS.
 7. Assemble `podcast/epNN.md` — the canon file — from the publishing doc
    and the final (cleaned) transcript. Format below.
@@ -272,6 +350,12 @@ Riverside" disclaimer even after publish, matching existing episodes.
   parity. Do a final `git diff` review before committing regardless.
 
 ## History
+
+- 2026-12-17: EP7 recorded 12-16. Added the transcript clean-up
+  procedure and the YouTube-first order; Riverside's form showed a
+  4,500-character description limit (the 4,000 figure above is from
+  September and may be out of date). The Riverside text for EP7 is a
+  full-length summary rather than prose plus a link, since it fits.
 
 - Episodes 1–4 were processed on Brian's private/work second brain,
   mirrored into this repo after the fact, with no working doc or bible
