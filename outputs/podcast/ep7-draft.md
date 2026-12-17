@@ -113,7 +113,7 @@ Next episode, in January: a look ahead at 2027, and what you do about all of thi
 - [Excalidraw](https://excalidraw.com)
 - [OpenAI Skydive, streaming video computer use (VentureBeat)](https://venturebeat.com/ai/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)
 - [NetScaler hybrid post-quantum cryptography docs](https://docs.netscaler.com/en-us/citrix-adc/current-release/ssl/hybrid-pqc.html)
-- Citrix blog post on post-quantum cryptography Brian mentions (published about two weeks before recording): URL to add
+- [The post-quantum timeline just got shorter. Here is how Citrix can help you prepare for the change. (Citrix blog)](https://www.citrix.com/blogs/2026-12/the-post-quantum-timeline-just-got-shorter-here-is-how-citrix-can-help-you-prepare-for-the-change)
 - [EP 6: Why AI agents aren't in the enterprise yet](https://www.brianmadden.ai/p/citrix-ai-hotsheet-ep-6-why-enterprises)
 - [EP 4: OSWorld 2.0, AI Reconciliation Maps, & the Futurist's Playbook](podcast/ep4.md)
 - Brian's second brain: https://brianmadden.ai (MCP: https://mcp.brianmadden.ai)

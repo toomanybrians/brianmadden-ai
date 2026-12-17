@@ -23,7 +23,7 @@ Riverside's YouTube integration works now, so publishing is one step:
 | Field | Value |
 |---|---|
 | Title | EP 7: Knowledge worker agents, 2026 in review, and what AI means for encryption |
-| Description | the DESCRIPTION block below (about 3,200 characters once Riverside adds link markup; limit 4,500) |
+| Description | the DESCRIPTION block below (about 3,700 characters once Riverside adds link markup; limit 4,500) |
 | Season | leave blank |
 | Episode number | 7 |
 | Type | Full episode |
@@ -107,6 +107,7 @@ Chapters
 1:01:49 2026 in one sentence, and the 2027 forecast
 1:02:38 Wrap-up: next episode in January
 
+Citrix blog on the post-quantum timeline: https://www.citrix.com/blogs/2026-12/the-post-quantum-timeline-just-got-shorter-here-is-how-citrix-can-help-you-prepare-for-the-change
 Brian's second brain: https://brianmadden.ai
 Dave's second brain: https://davebrear.ai
 ```
@@ -131,13 +132,13 @@ Concept options. Keep text to 3 to 5 big words; the two faces if you have a clea
 - [Excalidraw](https://excalidraw.com)
 - [OpenAI Skydive, streaming video computer use (VentureBeat)](https://venturebeat.com/ai/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)
 - [NetScaler hybrid post-quantum cryptography docs](https://docs.netscaler.com/en-us/citrix-adc/current-release/ssl/hybrid-pqc.html)
-- Citrix blog post on post-quantum cryptography Brian mentions (published about two weeks before recording): URL to add
+- [The post-quantum timeline just got shorter. Here is how Citrix can help you prepare for the change. (Citrix blog)](https://www.citrix.com/blogs/2026-12/the-post-quantum-timeline-just-got-shorter-here-is-how-citrix-can-help-you-prepare-for-the-change)
 - [EP 6: Why AI agents aren't in the enterprise yet](https://www.brianmadden.ai/p/citrix-ai-hotsheet-ep-6-why-enterprises)
 - [EP 4: OSWorld 2.0, AI Reconciliation Maps, & the Futurist's Playbook](podcast/ep4.md)
 - Brian's second brain: https://brianmadden.ai (MCP: https://mcp.brianmadden.ai)
 - Dave's second brain: https://davebrear.ai
 
-Open items: the Citrix post-quantum blog post URL (couldn't find it by search); Apple Podcasts, Spotify and Amazon Music episode links once live.
+Open items: Apple Podcasts, Spotify and Amazon Music episode links once live.
 
 ## LinkedIn post (draft; add the Riverside URL, or put it in the first comment)
 
@@ -159,8 +160,7 @@ Episode: [RIVERSIDE URL]
 2. YouTube URL.
 3. Apple Podcasts, Spotify and Amazon Music episode links, once they show up (Apple and Spotify can lag by an hour or more).
 4. Your final title, if you changed it.
-5. The Citrix post-quantum blog post URL, if you can find it (otherwise that link stays out).
-6. Anything in the by-ear list below you want to fix.
+5. Anything in the by-ear list below you want to fix.
 
 With those, the AI writes `podcast/ep7.md`, updates every index (and the speaking page in the other repo), and renders the optional Substack paste.
 
