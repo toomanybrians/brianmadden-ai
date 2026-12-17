@@ -75,10 +75,12 @@
     "slug": "shadow-ai-is-top-heavy",
     "description": "Unsanctioned AI use appears steepest among executives (90%+) and thins going down the org chart (40%+ ICs), inverting the bottom-up 'adoption at the edge' shape that worker-led AI framing assumes",
     "first_seen": "2026-08-11",
-    "last_seen": "2026-08-11",
-    "count": 1,
+    "last_seen": "2026-12-17",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Doctorow frames AI as automation imposed by bosses, citing press worry about workers refusing AI, which fits adoption pressure concentrating at the top."
+    ]
   },
   {
     "slug": "displaced-juniors-as-security-supply",
@@ -1630,11 +1632,12 @@
     "slug": "natural-language-agent-handoffs-drift-meaning",
     "description": "Plain-language handoffs between agents shift meaning at each step ('could indicate wear' becoming 'confirmed wear'), an argument for structured contracts between agents.",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-12-07",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-17",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Two newsletters show AI summaries converting hedged statements ('I'll confirm Monday', 'Could we ship Tuesday?') into stated commitments; the proposed fix is quote-backed claims with unconfirmed items blocked from distribution."
+      "Two newsletters show AI summaries converting hedged statements ('I'll confirm Monday', 'Could we ship Tuesday?') into stated commitments; the proposed fix is quote-backed claims with unconfirmed items blocked from distribution.",
+      "AWS's Trust in Depth post names keeping rules consistent across multi-agent handoffs as the unsolved next problem."
     ]
   },
   {
@@ -1830,11 +1833,12 @@
     "slug": "labs-buying-enterprise-operational-records",
     "description": "AI labs and data brokers paying businesses six to seven figures for multi-year operating records (micro1), turning a company's tacit operational knowledge into a sellable asset with no governance position on who decides to sell it.",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-11",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-17",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Separate occurrence: Tacit Labs (a16z Series A) pays individual scientists to document research decisions and sells the resulting judgment traces as training/eval data to labs (LifeSciBench with OpenAI)."
+      "Separate occurrence: Tacit Labs (a16z Series A) pays individual scientists to document research decisions and sells the resulting judgment traces as training/eval data to labs (LifeSciBench with OpenAI).",
+      "Separate occurrence: brokers buying physical-skill demonstration data from businesses, while Mollick argues companies overestimate their data advantage in the LLM era."
     ]
   },
   {
@@ -1926,11 +1930,12 @@
     "slug": "defender-organizational-friction-vs-attacker-speed",
     "description": "Attackers are limited by technical friction and defenders by organizational friction (Miessler), with METR showing agents win adversarial settings on volume, so giving defenders AI tools won't close a structural speed gap.",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-17",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Accenture survey: 70% of orgs still require a human on every security decision and only 15% can contain and recover; co-author says controls were designed at human speed and proposes ER-style triage."
+      "Accenture survey: 70% of orgs still require a human on every security decision and only 15% can contain and recover; co-author says controls were designed at human speed and proposes ER-style triage.",
+      "Counter-evidence: Fifth Third cut urgent patching from 30 days to 1, crediting years of modernization, and Commonwealth Bank's five-agent pipeline cut response from 4 hours to 5 minutes. Defenders can close the gap, but only after removing organizational friction."
     ]
   },
   {
@@ -1946,10 +1951,12 @@
     "slug": "tacit-knowledge-capture-reused-to-train-automation",
     "description": "Worker-recorded tacit knowledge captured for training guides (Squint head-camera footage) being reused to train humanoid robots that automate the same workers, with unions objecting and no consent or ownership framework.",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "count": 1,
+    "last_seen": "2026-12-17",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Separate occurrence: a physical-AI data supply chain buying recordings of tacit physical skill (grip, timing) from ordinary workplaces to train robots."
+    ]
   },
   {
     "slug": "consumer-ai-substituting-professional-services",
@@ -1964,16 +1971,45 @@
     "slug": "ai-defeats-physical-document-destruction",
     "description": "Frontier models reportedly reconstructing cross-cut shredded documents from a single photo, undermining physical destruction as a records-security control.",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "count": 1,
+    "last_seen": "2026-12-17",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Same reported shredding demo restated by Opinion AI, plus a new claim that GPT-6.3 Astra inferred phone passwords from video of hand movements. Still unverified demos."
+    ]
   },
   {
     "slug": "chip-vendor-retains-hardware-ownership",
     "description": "Nvidia reportedly retaining ownership of its GPU systems for their useful life with inspections and customer disclosure, turning AI hardware from an owned asset into a vendor-controlled lease.",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "ai-accelerated-formal-verification-as-security-control",
+    "description": "AI-written and AI-repaired formal proofs (AWS's deny-always-wins proof, Microsoft's Lean-checked crypto proofs) eliminating whole bug classes regardless of attacker model quality, plus evidence that unchanged code becomes exploitable as models improve.",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "deferring-builds-for-next-model",
+    "description": "Engineers postponing feature work by a month or two because a near-future model is expected to make it easier, a waiting-for-the-model habit that could spread to enterprise planning.",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "agents-routing-work-to-humans",
+    "description": "Predictions that agents pursuing goals will call humans as tools (a16z: an agent phoning an executive to unblock a reorg), inverting the human-at-the-top ordering of the cognitive stack.",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
     "count": 1,
     "status": "watching",
     "history": []

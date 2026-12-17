@@ -1036,3 +1036,42 @@ Notes from each recurrence:
 - AI Show hosts propose an 'AI value engineer' role translating subscription/seat/credit/token pricing into a standardized cost per task, alongside Nadella's outcome-first routing framework.
 
 **Status: not yet reviewed by Brian.**
+
+## `defender-organizational-friction-vs-attacker-speed` — flagged 2026-12-17
+
+Attackers are limited by technical friction and defenders by organizational friction (Miessler), with METR showing agents win adversarial settings on volume, so giving defenders AI tools won't close a structural speed gap.
+
+First seen 2026-12-14, recurred 3 times through 2026-12-17.
+
+Notes from each recurrence:
+
+- Accenture survey: 70% of orgs still require a human on every security decision and only 15% can contain and recover; co-author says controls were designed at human speed and proposes ER-style triage.
+- Counter-evidence: Fifth Third cut urgent patching from 30 days to 1, crediting years of modernization, and Commonwealth Bank's five-agent pipeline cut response from 4 hours to 5 minutes. Defenders can close the gap, but only after removing organizational friction.
+
+**Status: not yet reviewed by Brian.**
+
+## `labs-buying-enterprise-operational-records` — flagged 2026-12-17
+
+AI labs and data brokers paying businesses six to seven figures for multi-year operating records (micro1), turning a company's tacit operational knowledge into a sellable asset with no governance position on who decides to sell it.
+
+First seen 2026-12-03, recurred 3 times through 2026-12-17.
+
+Notes from each recurrence:
+
+- Separate occurrence: Tacit Labs (a16z Series A) pays individual scientists to document research decisions and sells the resulting judgment traces as training/eval data to labs (LifeSciBench with OpenAI).
+- Separate occurrence: brokers buying physical-skill demonstration data from businesses, while Mollick argues companies overestimate their data advantage in the LLM era.
+
+**Status: not yet reviewed by Brian.**
+
+## `natural-language-agent-handoffs-drift-meaning` — flagged 2026-12-17
+
+Plain-language handoffs between agents shift meaning at each step ('could indicate wear' becoming 'confirmed wear'), an argument for structured contracts between agents.
+
+First seen 2026-11-17, recurred 3 times through 2026-12-17.
+
+Notes from each recurrence:
+
+- Two newsletters show AI summaries converting hedged statements ('I'll confirm Monday', 'Could we ship Tuesday?') into stated commitments; the proposed fix is quote-backed claims with unconfirmed items blocked from distribution.
+- AWS's Trust in Depth post names keeping rules consistent across multi-agent handoffs as the unsolved next problem.
+
+**Status: not yet reviewed by Brian.**
