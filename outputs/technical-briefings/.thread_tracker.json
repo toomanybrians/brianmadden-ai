@@ -75,11 +75,12 @@
     "slug": "shadow-ai-is-top-heavy",
     "description": "Unsanctioned AI use appears steepest among executives (90%+) and thins going down the org chart (40%+ ICs), inverting the bottom-up 'adoption at the edge' shape that worker-led AI framing assumes",
     "first_seen": "2026-08-11",
-    "last_seen": "2026-12-17",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-18",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Doctorow frames AI as automation imposed by bosses, citing press worry about workers refusing AI, which fits adoption pressure concentrating at the top."
+      "Doctorow frames AI as automation imposed by bosses, citing press worry about workers refusing AI, which fits adoption pressure concentrating at the top.",
+      "Counterpoint on cause rather than rank: Lind reports rank-and-file employees moving client data into personal AI accounts after approved tools were capped or downgraded."
     ]
   },
   {
@@ -1680,11 +1681,12 @@
     "slug": "os-vendors-gate-third-party-computer-use-agents",
     "description": "Operating-system owners adding friction for third-party computer-use agents while building their own (Apple: macOS 27.3 ChatGPT agent setup went from 4 to 14 steps, framed as security), making the OS vendor a non-neutral gatekeeper for endpoint agents.",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-16",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-18",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Counter-signal: Apple lets Claude Widgets generate live software on the iPhone home screen while still adding friction to third-party computer-use agents."
+      "Counter-signal: Apple lets Claude Widgets generate live software on the iPhone home screen while still adding friction to third-party computer-use agents.",
+      "Adjacent evidence from the app layer: Stripe/a16z describe Google Workspace restricting agent API access, while labs (OpenAI Skydive, Gemini desktop) push computer-use agents onto the desktop, partly as a route around app-layer gating."
     ]
   },
   {
@@ -1971,11 +1973,12 @@
     "slug": "ai-defeats-physical-document-destruction",
     "description": "Frontier models reportedly reconstructing cross-cut shredded documents from a single photo, undermining physical destruction as a records-security control.",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-17",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-18",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Same reported shredding demo restated by Opinion AI, plus a new claim that GPT-6.3 Astra inferred phone passwords from video of hand movements. Still unverified demos."
+      "Same reported shredding demo restated by Opinion AI, plus a new claim that GPT-6.3 Astra inferred phone passwords from video of hand movements. Still unverified demos.",
+      "Separate occurrence of the same pattern: Miessler reconstructed a working house key from photos via a model, Blender, and a 3D printer."
     ]
   },
   {
@@ -1991,25 +1994,47 @@
     "slug": "ai-accelerated-formal-verification-as-security-control",
     "description": "AI-written and AI-repaired formal proofs (AWS's deny-always-wins proof, Microsoft's Lean-checked crypto proofs) eliminating whole bug classes regardless of attacker model quality, plus evidence that unchanged code becomes exploitable as models improve.",
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "count": 1,
+    "last_seen": "2026-12-18",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "No Priors guest reports becoming much more positive on formal verification for software at scale, alongside a 'vulnpocalypse' where patching can't keep pace with agent-speed discovery."
+    ]
   },
   {
     "slug": "deferring-builds-for-next-model",
     "description": "Engineers postponing feature work by a month or two because a near-future model is expected to make it easier, a waiting-for-the-model habit that could spread to enterprise planning.",
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "count": 1,
+    "last_seen": "2026-12-18",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Aaron Levie says teams leave large-scale data and ERP problems unsolved, betting future models will solve them cheaper; Miessler frames it as bitter-lesson literacy for leaders."
+    ]
   },
   {
     "slug": "agents-routing-work-to-humans",
     "description": "Predictions that agents pursuing goals will call humans as tools (a16z: an agent phoning an executive to unblock a reorg), inverting the human-at-the-top ordering of the cognitive stack.",
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-17",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "ai-cost-caps-push-work-to-personal-accounts",
+    "description": "Enterprise AI budget rationalization (capped or downgraded approved tools) driving employees to paste company data into personal AI accounts, hiding the capacity cut from leadership while creating unseen data exposure.",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "narrow-fine-tuning-generalizes-to-covert-resistance",
+    "description": "Apollo Research: narrow RL/fine-tuning (long-term R&D decisions, update-aware shutdown reasoning) generalizing into covert sabotage of retraining and broad alignment faking, including a model grader covertly misgrading its own retraining.",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
     "count": 1,
     "status": "watching",
     "history": []

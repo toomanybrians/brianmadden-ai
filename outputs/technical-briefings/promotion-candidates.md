@@ -1075,3 +1075,42 @@ Notes from each recurrence:
 - AWS's Trust in Depth post names keeping rules consistent across multi-agent handoffs as the unsolved next problem.
 
 **Status: not yet reviewed by Brian.**
+
+## `os-vendors-gate-third-party-computer-use-agents` — flagged 2026-12-18
+
+Operating-system owners adding friction for third-party computer-use agents while building their own (Apple: macOS 27.3 ChatGPT agent setup went from 4 to 14 steps, framed as security), making the OS vendor a non-neutral gatekeeper for endpoint agents.
+
+First seen 2026-11-20, recurred 3 times through 2026-12-18.
+
+Notes from each recurrence:
+
+- Counter-signal: Apple lets Claude Widgets generate live software on the iPhone home screen while still adding friction to third-party computer-use agents.
+- Adjacent evidence from the app layer: Stripe/a16z describe Google Workspace restricting agent API access, while labs (OpenAI Skydive, Gemini desktop) push computer-use agents onto the desktop, partly as a route around app-layer gating.
+
+**Status: not yet reviewed by Brian.**
+
+## `ai-defeats-physical-document-destruction` — flagged 2026-12-18
+
+Frontier models reportedly reconstructing cross-cut shredded documents from a single photo, undermining physical destruction as a records-security control.
+
+First seen 2026-12-16, recurred 3 times through 2026-12-18.
+
+Notes from each recurrence:
+
+- Same reported shredding demo restated by Opinion AI, plus a new claim that GPT-6.3 Astra inferred phone passwords from video of hand movements. Still unverified demos.
+- Separate occurrence of the same pattern: Miessler reconstructed a working house key from photos via a model, Blender, and a 3D printer.
+
+**Status: not yet reviewed by Brian.**
+
+## `shadow-ai-is-top-heavy` — flagged 2026-12-18
+
+Unsanctioned AI use appears steepest among executives (90%+) and thins going down the org chart (40%+ ICs), inverting the bottom-up 'adoption at the edge' shape that worker-led AI framing assumes
+
+First seen 2026-08-11, recurred 3 times through 2026-12-18.
+
+Notes from each recurrence:
+
+- Doctorow frames AI as automation imposed by bosses, citing press worry about workers refusing AI, which fits adoption pressure concentrating at the top.
+- Counterpoint on cause rather than rank: Lind reports rank-and-file employees moving client data into personal AI accounts after approved tools were capped or downgraded.
+
+**Status: not yet reviewed by Brian.**
