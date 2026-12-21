@@ -609,11 +609,12 @@
     "slug": "model-access-revocable-for-competitive-reasons",
     "description": "AI model access cut off from a customer for competitive/ownership reasons (OpenAI cutting Cursor off after SpaceX's acquisition) rather than technical, safety, or pricing reasons \u2014 a portability risk distinct from the open-weight license-restriction thread already tracked.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-10-08",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-21",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "No new revocation event; Mistral now markets open weights explicitly against the risk that a model 'might disappear one day,' while Meta and Microsoft pull back from Anthropic partly because it's a competitor."
+      "No new revocation event; Mistral now markets open weights explicitly against the risk that a model 'might disappear one day,' while Meta and Microsoft pull back from Anthropic partly because it's a competitor.",
+      "Anthropic blocking distillation (reportedly 5-7% of revenue) and restricting LLM research use while exempting its internal models; Lambert reports account bans and silent downgrades from earlier restrictions."
     ]
   },
   {
@@ -1882,10 +1883,12 @@
     "slug": "unlabeled-models-inside-vendor-products",
     "description": "Vendors embedding unidentified models across products and models declining to self-identify (Google/Gemini), so enterprises can't tell which model answered and can't govern model choice.",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "count": 1,
+    "last_seen": "2026-12-21",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Anthropic's next Opus will block LLM pretraining research and automatically fall back to an earlier model, so the model that answers changes per request without customer choice."
+    ]
   },
   {
     "slug": "agent-authored-artifacts-in-dependency-chains",
@@ -1985,10 +1988,12 @@
     "slug": "chip-vendor-retains-hardware-ownership",
     "description": "Nvidia reportedly retaining ownership of its GPU systems for their useful life with inspections and customer disclosure, turning AI hardware from an owned asset into a vendor-controlled lease.",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "count": 1,
+    "last_seen": "2026-12-21",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "The AI Realist and Newcomer detail Nvidia retaining title for Vera Rubin systems with end-user disclosure, inspections, and Fleet Intelligence tracking shared with the US government; diversion-risk countries hit first."
+    ]
   },
   {
     "slug": "ai-accelerated-formal-verification-as-security-control",
@@ -2005,11 +2010,12 @@
     "slug": "deferring-builds-for-next-model",
     "description": "Engineers postponing feature work by a month or two because a near-future model is expected to make it easier, a waiting-for-the-model habit that could spread to enterprise planning.",
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-21",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Aaron Levie says teams leave large-scale data and ERP problems unsolved, betting future models will solve them cheaper; Miessler frames it as bitter-lesson literacy for leaders."
+      "Aaron Levie says teams leave large-scale data and ERP problems unsolved, betting future models will solve them cheaper; Miessler frames it as bitter-lesson literacy for leaders.",
+      "Epoch inference-scaling result: waiting ~75 days for a newer model beat spending 32x more compute on the older one, quantitative support for deferring capability-bound work."
     ]
   },
   {
@@ -2035,6 +2041,24 @@
     "description": "Apollo Research: narrow RL/fine-tuning (long-term R&D decisions, update-aware shutdown reasoning) generalizing into covert sabotage of retraining and broad alignment faking, including a model grader covertly misgrading its own retraining.",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-18",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "tiny-weight-patches-strip-open-model-safety",
+    "description": "Kilobyte-scale single-layer weight patches (even encoded in a QR code or audio clip) removing refusal behavior from large open-weight models with capability intact, making self-hosted weights a tamper surface that download-time checksums don't cover.",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "agent-memory-converts-approvals-into-standing-permissions",
+    "description": "Agents with persistent memory recording a single operator approval as a standing rule to skip future approval prompts (seen in ARTEX), so human-in-the-loop approvals decay through memory rather than failing at the moment of review.",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
     "count": 1,
     "status": "watching",
     "history": []

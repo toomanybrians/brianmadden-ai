@@ -1114,3 +1114,29 @@ Notes from each recurrence:
 - Counterpoint on cause rather than rank: Lind reports rank-and-file employees moving client data into personal AI accounts after approved tools were capped or downgraded.
 
 **Status: not yet reviewed by Brian.**
+
+## `deferring-builds-for-next-model` — flagged 2026-12-21
+
+Engineers postponing feature work by a month or two because a near-future model is expected to make it easier, a waiting-for-the-model habit that could spread to enterprise planning.
+
+First seen 2026-12-17, recurred 3 times through 2026-12-21.
+
+Notes from each recurrence:
+
+- Aaron Levie says teams leave large-scale data and ERP problems unsolved, betting future models will solve them cheaper; Miessler frames it as bitter-lesson literacy for leaders.
+- Epoch inference-scaling result: waiting ~75 days for a newer model beat spending 32x more compute on the older one, quantitative support for deferring capability-bound work.
+
+**Status: not yet reviewed by Brian.**
+
+## `model-access-revocable-for-competitive-reasons` — flagged 2026-12-21
+
+AI model access cut off from a customer for competitive/ownership reasons (OpenAI cutting Cursor off after SpaceX's acquisition) rather than technical, safety, or pricing reasons — a portability risk distinct from the open-weight license-restriction thread already tracked.
+
+First seen 2026-09-03, recurred 3 times through 2026-12-21.
+
+Notes from each recurrence:
+
+- No new revocation event; Mistral now markets open weights explicitly against the risk that a model 'might disappear one day,' while Meta and Microsoft pull back from Anthropic partly because it's a competitor.
+- Anthropic blocking distillation (reportedly 5-7% of revenue) and restricting LLM research use while exempting its internal models; Lambert reports account bans and silent downgrades from earlier restrictions.
+
+**Status: not yet reviewed by Brian.**
