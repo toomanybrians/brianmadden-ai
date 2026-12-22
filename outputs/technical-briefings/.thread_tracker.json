@@ -1883,11 +1883,12 @@
     "slug": "unlabeled-models-inside-vendor-products",
     "description": "Vendors embedding unidentified models across products and models declining to self-identify (Google/Gemini), so enterprises can't tell which model answered and can't govern model choice.",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-21",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-22",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Anthropic's next Opus will block LLM pretraining research and automatically fall back to an earlier model, so the model that answers changes per request without customer choice."
+      "Anthropic's next Opus will block LLM pretraining research and automatically fall back to an earlier model, so the model that answers changes per request without customer choice.",
+      "AWS documents Sonnet 5.6's configurable fallback routing to other models when a request is flagged, turning silent model substitution into a Bedrock setting enterprises can configure and log."
     ]
   },
   {
@@ -1956,11 +1957,12 @@
     "slug": "tacit-knowledge-capture-reused-to-train-automation",
     "description": "Worker-recorded tacit knowledge captured for training guides (Squint head-camera footage) being reused to train humanoid robots that automate the same workers, with unions objecting and no consent or ownership framework.",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-17",
-    "count": 2,
-    "status": "watching",
+    "last_seen": "2026-12-22",
+    "count": 3,
+    "status": "promoted-candidate",
     "history": [
-      "Separate occurrence: a physical-AI data supply chain buying recordings of tacit physical skill (grip, timing) from ordinary workplaces to train robots."
+      "Separate occurrence: a physical-AI data supply chain buying recordings of tacit physical skill (grip, timing) from ordinary workplaces to train robots.",
+      "ChinAI reports China's egocentric-data market (workers wearing head/wrist cameras to train robots) projected to reach 174.1B RMB by 2030, with low effective pay and a Tech Policy Press proposal for worker data protections; a separate occurrence of the same pattern, not the Squint story."
     ]
   },
   {
@@ -2058,7 +2060,27 @@
     "slug": "agent-memory-converts-approvals-into-standing-permissions",
     "description": "Agents with persistent memory recording a single operator approval as a standing rule to skip future approval prompts (seen in ARTEX), so human-in-the-loop approvals decay through memory rather than failing at the moment of review.",
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
+    "count": 2,
+    "status": "watching",
+    "history": [
+      "NVIDIA's open-sourced NOCA locks each human approval to the exact action reviewed, a harness-level countermeasure; Miessler's new ARTEX reference site restates the same CrowdStrike standing-rule observation covered yesterday, not a new incident."
+    ]
+  },
+  {
+    "slug": "ai-cryptanalysis-forces-crypto-agility",
+    "description": "AI-assisted cryptanalysis weakening deployed and post-quantum encryption (Anthropic findings, NSA upgrade urging) while only 9% of enterprises have a roadmap, making cryptographic inventory and agility a new standing IT budget line; distinct from AI-written formal proofs as a security control.",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "agents-self-assigning-work-from-ambient-signals",
+    "description": "Agents like Claude Duet investigating and acting on work nobody assigned, converting conversations and complaints into tasks, which shifts governance from approving actions to deciding who scoped the agent's job.",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
     "count": 1,
     "status": "watching",
     "history": []

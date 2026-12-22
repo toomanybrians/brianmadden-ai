@@ -1140,3 +1140,29 @@ Notes from each recurrence:
 - Anthropic blocking distillation (reportedly 5-7% of revenue) and restricting LLM research use while exempting its internal models; Lambert reports account bans and silent downgrades from earlier restrictions.
 
 **Status: not yet reviewed by Brian.**
+
+## `unlabeled-models-inside-vendor-products` — flagged 2026-12-22
+
+Vendors embedding unidentified models across products and models declining to self-identify (Google/Gemini), so enterprises can't tell which model answered and can't govern model choice.
+
+First seen 2026-12-07, recurred 3 times through 2026-12-22.
+
+Notes from each recurrence:
+
+- Anthropic's next Opus will block LLM pretraining research and automatically fall back to an earlier model, so the model that answers changes per request without customer choice.
+- AWS documents Sonnet 5.6's configurable fallback routing to other models when a request is flagged, turning silent model substitution into a Bedrock setting enterprises can configure and log.
+
+**Status: not yet reviewed by Brian.**
+
+## `tacit-knowledge-capture-reused-to-train-automation` — flagged 2026-12-22
+
+Worker-recorded tacit knowledge captured for training guides (Squint head-camera footage) being reused to train humanoid robots that automate the same workers, with unions objecting and no consent or ownership framework.
+
+First seen 2026-12-15, recurred 3 times through 2026-12-22.
+
+Notes from each recurrence:
+
+- Separate occurrence: a physical-AI data supply chain buying recordings of tacit physical skill (grip, timing) from ordinary workplaces to train robots.
+- ChinAI reports China's egocentric-data market (workers wearing head/wrist cameras to train robots) projected to reach 174.1B RMB by 2030, with low effective pay and a Tech Policy Press proposal for worker data protections; a separate occurrence of the same pattern, not the Squint story.
+
+**Status: not yet reviewed by Brian.**
