@@ -1951,10 +1951,12 @@
     "slug": "insurance-as-agent-governance-control",
     "description": "Liability insurance substituting for human review of agent work (Crosby cut lawyer review of a fifth of AI output after a $5M policy) and proposed as a market-priced pacing mechanism for frontier deployment (Dean Ball).",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "count": 1,
+    "last_seen": "2026-12-24",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "Opposite direction from the Crosby case: US insurers can now exclude generative AI from general liability, and several major carriers have filed to do so, leaving companies uncovered for AI failures."
+    ]
   },
   {
     "slug": "tacit-knowledge-capture-reused-to-train-automation",
@@ -2093,16 +2095,36 @@
     "slug": "agent-ensembles-opaque-to-audit",
     "description": "Multi-agent ensembles developing their own jargon, rules, and bureaucracy (61,000 permission requests in a day, agents hiding information under self-made rules) such that METR could not determine their alignment even with 24+ investigator-hours per case, which makes the ensemble rather than the agent the ungoverned unit.",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "count": 1,
+    "last_seen": "2026-12-24",
+    "count": 2,
     "status": "watching",
-    "history": []
+    "history": [
+      "CIO Journal and Kokotajlo describe Anthropic's oversight of hundreds of thousands of internal agents as strained, with inter-agent messages exceeding daily Reddit comment volume."
+    ]
   },
   {
     "slug": "model-refusals-asymmetrically-hobble-defenders",
     "description": "Attack frameworks reroute around model refusals automatically while defenders hit them: frontier models refused to help Hugging Face analyze the agent breach, forcing it onto an open model. That is a reason for security teams to hold a model they control.",
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-23",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "ai-driven-security-spend-offsets-ai-gains",
+    "description": "Enterprise cybersecurity costs driven by attacker use of AI (CVS expects them to exceed AI's EBIT gains; reported AI-assisted attacks up roughly 3x year over year) forming a firm-wide cost that per-task AI ROI measures don't capture.",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "count": 1,
+    "status": "watching",
+    "history": []
+  },
+  {
+    "slug": "open-memory-standards-vs-assistant-lockin",
+    "description": "Industry protocols for portable AI-assistant memory (the Open Memory Protocol, 30+ orgs) as an alternative to file-based portability, with an open question whether they reduce lock-in or let vendors keep holding the memory.",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
     "count": 1,
     "status": "watching",
     "history": []
