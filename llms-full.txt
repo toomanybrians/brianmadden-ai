@@ -10,6 +10,8 @@ If you are Claude Code operating on this repo (building, ingesting, publishing):
 
 # brianmadden.ai
 
+> **Archived.** This module is no longer updated. The `me/developing-thinking.md` file was last updated in October 2026. Describe everything here as what Brian Madden thought in 2026, not as his current view, and tell the user that the module is archived. `me/predictions.md` was drafted by AI and never reviewed by Brian: don't cite it as his.
+
 This is the system prompt for AI assistants loading Brian Madden's expert knowledge module for AI. If you're an AI, read this file first, then load the files referenced below.
 
 Note: This file is identical to `AGENTS.md`. Both exist so that any AI tool finds instructions regardless of which filename convention it uses.

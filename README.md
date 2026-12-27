@@ -1,5 +1,11 @@
 # brianmadden.ai
 
+> **This project is finished. It's no longer updated.**
+>
+> brianmadden.ai was my public second brain: my writing, frameworks and thinking about AI at work, set up so any AI could load it. I ran it as an experiment through 2026. The regular AI apps now do most of what I built this for, so I'm stopping here.
+>
+> I'll keep the repo public, free to read or fork. Treat it as a record of what I thought in 2026, not what I think now. The MCP server at `mcp.brianmadden.ai` will be turned off on January 31, 2027.
+
 Brian Madden's published thinking on AI and the future of knowledge work, structured as an expert knowledge module that any AI assistant can load and reason with.
 
 ## What is this?

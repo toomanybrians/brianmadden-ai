@@ -4,6 +4,15 @@ Audit trail for all content synced to brianmadden.ai. Every commit gets an entry
 
 ---
 
+## 2026-12-27 — Project retired: notices added, public daily brief stopped
+
+**What changed:**
+- Retirement notices added to `README.md`, `CLAUDE.md`, `AGENTS.md` and `llms.txt`, in wording Brian edited and approved. The MCP server and bmad.com carry matching notices. The server is scheduled to be turned off on January 31, 2027.
+- The public daily brief, the missed-brief alert and the monthly audit are turned off. No new briefs or ingest notes will be added here.
+- No canon content changed. `me/predictions.md` is still unreviewed, and the AI-facing notice says not to cite it as Brian's.
+
+**Automated checks:** `check_public_safe.py`, `check_doc_accuracy.py` and `build_indexes.py --check` clean.
+
 ## 2026-11-06 (later) — Missed-brief alert, paste-spacing fix, living predictions file, weekly skill updates
 
 **What changed:**
